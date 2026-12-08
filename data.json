@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T19:33:59Z",
-  "count": 145,
+  "generated": "2026-12-08T00:16:26Z",
+  "count": 144,
   "results": [
     {
       "ticker": "PFE",
@@ -10,14 +10,14 @@
         "label": "\u26a0 Flagged",
         "cls": "t-flag",
         "order": 4,
-        "pct": -0.2862,
+        "pct": -0.3629,
         "pass": false
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0523,
+        "pct": 0.0608,
         "pass": true
       },
       "revPass": false,
@@ -31,10 +31,10 @@
       "tier": "Dividend Contender",
       "payoutPct": 245.71,
       "payoutFlag": true,
-      "yieldNum": 7.59,
-      "yieldRaw": "7.6%",
+      "yieldNum": 7.45,
+      "yieldRaw": "7.5%",
       "statusKey": "border",
-      "note": "5yr: -28.6% \u00b7 90d: +5.2% \u00b7 Rev: -0.4% YoY \u00b7 Div streak: 15 yrs \u00b7 3Y div CAGR: +2.4% \u00b7 Payout: 245.7% \u26a0"
+      "note": "5yr: -36.3% \u00b7 90d: +6.1% \u00b7 Rev: -0.4% YoY \u00b7 Div streak: 15 yrs \u00b7 3Y div CAGR: +2.4% \u00b7 Payout: 245.7% \u26a0"
     },
     {
       "ticker": "VICI",
@@ -44,14 +44,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1458,
+        "pct": 0.1698,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0101,
+        "pct": 0.0316,
         "pass": true
       },
       "revPass": true,
@@ -65,44 +65,10 @@
       "tier": "Dividend Challenger",
       "payoutPct": 83.8,
       "payoutFlag": false,
-      "yieldNum": 7.41,
-      "yieldRaw": "7.4%",
+      "yieldNum": 7.33,
+      "yieldRaw": "7.3%",
       "statusKey": "meets",
-      "note": "5yr: +14.6% \u00b7 90d: +1.0% \u00b7 Rev: +5.8% YoY \u00b7 Div streak: 7 yrs \u00b7 3Y div CAGR: +5.6% \u00b7 Payout: 83.8%"
-    },
-    {
-      "ticker": "HRL",
-      "company": "Hormel Foods Corporation",
-      "sector": "Consumer Defensive",
-      "t5": {
-        "label": "\u26a0 Flagged",
-        "cls": "t-flag",
-        "order": 4,
-        "pct": -0.4752,
-        "pass": false
-      },
-      "t90": {
-        "label": "\u2197 Moderate",
-        "cls": "t-mod",
-        "order": 2,
-        "pct": -0.0048,
-        "pass": true
-      },
-      "revPass": false,
-      "revPct": -0.026,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 24,
-      "cagr1y": 2.47,
-      "cagr3y": 3.71,
-      "cagr5y": 4.47,
-      "tier": "Dividend Contender",
-      "payoutPct": 127.17,
-      "payoutFlag": true,
-      "yieldNum": 5.99,
-      "yieldRaw": "6.0%",
-      "statusKey": "border",
-      "note": "5yr: -47.5% \u00b7 90d: -0.5% \u00b7 Rev: -2.6% YoY \u00b7 Div streak: 24 yrs \u00b7 3Y div CAGR: +3.7% \u00b7 Payout: 127.2% \u26a0"
+      "note": "5yr: +17.0% \u00b7 90d: +3.2% \u00b7 Rev: +5.8% YoY \u00b7 Div streak: 7 yrs \u00b7 3Y div CAGR: +5.6% \u00b7 Payout: 83.8%"
     },
     {
       "ticker": "VZ",
@@ -112,14 +78,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.3265,
+        "pct": 0.2615,
         "pass": true
       },
       "t90": {
-        "label": "\u2197 Moderate",
-        "cls": "t-mod",
-        "order": 2,
-        "pct": -0.0296,
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.0288,
         "pass": true
       },
       "revPass": true,
@@ -133,44 +99,44 @@
       "tier": "Dividend Contender",
       "payoutPct": 71.75,
       "payoutFlag": false,
-      "yieldNum": 5.93,
-      "yieldRaw": "5.9%",
+      "yieldNum": 5.81,
+      "yieldRaw": "5.8%",
       "statusKey": "meets",
-      "note": "5yr: +32.6% \u00b7 90d: -3.0% \u00b7 Rev: +1.5% YoY \u00b7 Div streak: 24 yrs \u00b7 3Y div CAGR: +1.9% \u00b7 Payout: 71.8%"
+      "note": "5yr: +26.2% \u00b7 90d: +2.9% \u00b7 Rev: +1.5% YoY \u00b7 Div streak: 24 yrs \u00b7 3Y div CAGR: +1.9% \u00b7 Payout: 71.8%"
     },
     {
-      "ticker": "MO",
-      "company": "Altria Group, Inc.",
+      "ticker": "HRL",
+      "company": "Hormel Foods Corporation",
       "sector": "Consumer Defensive",
       "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 1.5645,
-        "pass": true
+        "label": "\u26a0 Flagged",
+        "cls": "t-flag",
+        "order": 4,
+        "pct": -0.5068,
+        "pass": false
       },
       "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.1599,
+        "label": "\u2197 Moderate",
+        "cls": "t-mod",
+        "order": 2,
+        "pct": -0.0328,
         "pass": true
       },
-      "revPass": true,
-      "revPct": 0.036,
+      "revPass": false,
+      "revPct": -0.026,
       "revAvail": true,
       "divPass": true,
-      "divStreak": 16,
-      "cagr1y": 4.0,
-      "cagr3y": 4.17,
-      "cagr5y": 4.12,
+      "divStreak": 24,
+      "cagr1y": 2.47,
+      "cagr3y": 3.71,
+      "cagr5y": 4.47,
       "tier": "Dividend Contender",
-      "payoutPct": 88.45,
+      "payoutPct": 127.17,
       "payoutFlag": true,
-      "yieldNum": 5.56,
-      "yieldRaw": "5.6%",
-      "statusKey": "meets",
-      "note": "5yr: +156.4% \u00b7 90d: +16.0% \u00b7 Rev: +3.6% YoY \u00b7 Div streak: 16 yrs \u00b7 3Y div CAGR: +4.2% \u00b7 Payout: 88.5% \u26a0"
+      "yieldNum": 5.75,
+      "yieldRaw": "5.8%",
+      "statusKey": "border",
+      "note": "5yr: -50.7% \u00b7 90d: -3.3% \u00b7 Rev: -2.6% YoY \u00b7 Div streak: 24 yrs \u00b7 3Y div CAGR: +3.7% \u00b7 Payout: 127.2% \u26a0"
     },
     {
       "ticker": "UPS",
@@ -180,14 +146,14 @@
         "label": "\u26a0 Flagged",
         "cls": "t-flag",
         "order": 4,
-        "pct": -0.2684,
+        "pct": -0.2813,
         "pass": false
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.2104,
+        "pct": 0.1891,
         "pass": true
       },
       "revPass": true,
@@ -204,41 +170,41 @@
       "yieldNum": 5.51,
       "yieldRaw": "5.5%",
       "statusKey": "border",
-      "note": "5yr: -26.8% \u00b7 90d: +21.0% \u00b7 Rev: +6.7% YoY \u00b7 Div streak: 26 yrs \u00b7 3Y div CAGR: +2.6% \u00b7 Payout: 126.4% \u26a0"
+      "note": "5yr: -28.1% \u00b7 90d: +18.9% \u00b7 Rev: +6.7% YoY \u00b7 Div streak: 26 yrs \u00b7 3Y div CAGR: +2.6% \u00b7 Payout: 126.4% \u26a0"
     },
     {
-      "ticker": "O",
-      "company": "Realty Income Corporation",
-      "sector": "Real Estate",
+      "ticker": "MO",
+      "company": "Altria Group, Inc.",
+      "sector": "Consumer Defensive",
       "t5": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1679,
+        "pct": 1.4108,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0254,
+        "pct": 0.1395,
         "pass": true
       },
       "revPass": true,
-      "revPct": 0.102,
+      "revPct": 0.036,
       "revAvail": true,
-      "divPass": false,
-      "divStreak": 1,
-      "cagr1y": 21.52,
-      "cagr3y": 5.5,
-      "cagr5y": 5.13,
-      "tier": "No Streak",
-      "payoutPct": 222.26,
+      "divPass": true,
+      "divStreak": 16,
+      "cagr1y": 4.0,
+      "cagr3y": 4.17,
+      "cagr5y": 4.12,
+      "tier": "Dividend Contender",
+      "payoutPct": 88.45,
       "payoutFlag": true,
-      "yieldNum": 5.44,
+      "yieldNum": 5.41,
       "yieldRaw": "5.4%",
-      "statusKey": "border",
-      "note": "5yr: +16.8% \u00b7 90d: +2.5% \u00b7 Rev: +10.2% YoY \u00b7 Div streak: 1 yr \u00b7 3Y div CAGR: +5.5% \u00b7 Payout: 222.3% \u26a0"
+      "statusKey": "meets",
+      "note": "5yr: +141.1% \u00b7 90d: +14.0% \u00b7 Rev: +3.6% YoY \u00b7 Div streak: 16 yrs \u00b7 3Y div CAGR: +4.2% \u00b7 Payout: 88.5% \u26a0"
     },
     {
       "ticker": "CMCSA",
@@ -248,14 +214,14 @@
         "label": "\u26a0 Flagged",
         "cls": "t-flag",
         "order": 4,
-        "pct": -0.3554,
+        "pct": -0.3447,
         "pass": false
       },
       "t90": {
-        "label": "\u2197 Moderate",
-        "cls": "t-mod",
-        "order": 2,
-        "pct": -0.0088,
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.1236,
         "pass": true
       },
       "revPass": false,
@@ -269,10 +235,44 @@
       "tier": "Dividend Challenger",
       "payoutPct": 41.77,
       "payoutFlag": false,
-      "yieldNum": 5.3,
-      "yieldRaw": "5.3%",
+      "yieldNum": 5.4,
+      "yieldRaw": "5.4%",
       "statusKey": "border",
-      "note": "5yr: -35.5% \u00b7 90d: -0.9% \u00b7 Rev: -6.1% YoY \u00b7 Div streak: 6 yrs \u00b7 3Y div CAGR: +7.0% \u00b7 Payout: 41.8%"
+      "note": "5yr: -34.5% \u00b7 90d: +12.4% \u00b7 Rev: -6.1% YoY \u00b7 Div streak: 6 yrs \u00b7 3Y div CAGR: +7.0% \u00b7 Payout: 41.8%"
+    },
+    {
+      "ticker": "O",
+      "company": "Realty Income Corporation",
+      "sector": "Real Estate",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.1472,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.0711,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.102,
+      "revAvail": true,
+      "divPass": false,
+      "divStreak": 1,
+      "cagr1y": 21.52,
+      "cagr3y": 5.5,
+      "cagr5y": 5.13,
+      "tier": "No Streak",
+      "payoutPct": 222.26,
+      "payoutFlag": true,
+      "yieldNum": 5.38,
+      "yieldRaw": "5.4%",
+      "statusKey": "border",
+      "note": "5yr: +14.7% \u00b7 90d: +7.1% \u00b7 Rev: +10.2% YoY \u00b7 Div streak: 1 yr \u00b7 3Y div CAGR: +5.5% \u00b7 Payout: 222.3% \u26a0"
     },
     {
       "ticker": "T",
@@ -282,14 +282,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.7753,
+        "pct": 0.7055,
         "pass": true
       },
       "t90": {
         "label": "\u2194 Mixed",
         "cls": "t-mix",
         "order": 3,
-        "pct": -0.1084,
+        "pct": -0.085,
         "pass": false
       },
       "revPass": true,
@@ -306,7 +306,7 @@
       "yieldNum": 4.85,
       "yieldRaw": "4.8%",
       "statusKey": "border",
-      "note": "5yr: +77.5% \u00b7 90d: -10.8% \u00b7 Rev: +5.3% YoY \u00b7 Div streak: 2 yrs \u00b7 3Y div CAGR: -6.3% \u00b7 Payout: 59.4%"
+      "note": "5yr: +70.5% \u00b7 90d: -8.5% \u00b7 Rev: +5.3% YoY \u00b7 Div streak: 2 yrs \u00b7 3Y div CAGR: -6.3% \u00b7 Payout: 59.4%"
     },
     {
       "ticker": "DOW",
@@ -316,14 +316,14 @@
         "label": "\u26a0 Flagged",
         "cls": "t-flag",
         "order": 4,
-        "pct": -0.2954,
+        "pct": -0.3013,
         "pass": false
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.022,
+        "pct": 0.0131,
         "pass": true
       },
       "revPass": true,
@@ -337,78 +337,10 @@
       "tier": "No Streak",
       "payoutPct": 700.0,
       "payoutFlag": true,
-      "yieldNum": 4.77,
+      "yieldNum": 4.76,
       "yieldRaw": "4.8%",
       "statusKey": "border",
-      "note": "5yr: -29.5% \u00b7 90d: +2.2% \u00b7 Rev: +13.0% YoY \u00b7 3Y div CAGR: -9.1% \u00b7 Payout: 700.0% \u26a0"
-    },
-    {
-      "ticker": "OKE",
-      "company": "ONEOK, Inc.",
-      "sector": "Energy",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.9188,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2197 Moderate",
-        "cls": "t-mod",
-        "order": 2,
-        "pct": -0.0467,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.443,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 37,
-      "cagr1y": 4.04,
-      "cagr3y": 3.28,
-      "cagr5y": 1.95,
-      "tier": "Dividend Aristocrat",
-      "payoutPct": 65.84,
-      "payoutFlag": false,
-      "yieldNum": 4.72,
-      "yieldRaw": "4.7%",
-      "statusKey": "meets",
-      "note": "5yr: +91.9% \u00b7 90d: -4.7% \u00b7 Rev: +44.3% YoY \u00b7 Div streak: 37 yrs \u00b7 3Y div CAGR: +3.3% \u00b7 Payout: 65.8%"
-    },
-    {
-      "ticker": "KMB",
-      "company": "Kimberly-Clark Corporation",
-      "sector": "Consumer Defensive",
-      "t5": {
-        "label": "\u2197 Moderate",
-        "cls": "t-mod",
-        "order": 2,
-        "pct": -0.0291,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.1167,
-        "pass": true
-      },
-      "revPass": false,
-      "revPct": -0.004,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 20,
-      "cagr1y": 3.28,
-      "cagr3y": 2.79,
-      "cagr5y": 3.32,
-      "tier": "Dividend Contender",
-      "payoutPct": 97.33,
-      "payoutFlag": true,
-      "yieldNum": 4.71,
-      "yieldRaw": "4.7%",
-      "statusKey": "border",
-      "note": "5yr: -2.9% \u00b7 90d: +11.7% \u00b7 Rev: -0.4% YoY \u00b7 Div streak: 20 yrs \u00b7 3Y div CAGR: +2.8% \u00b7 Payout: 97.3% \u26a0"
+      "note": "5yr: -30.1% \u00b7 90d: +1.3% \u00b7 Rev: +13.0% YoY \u00b7 3Y div CAGR: -9.1% \u00b7 Payout: 700.0% \u26a0"
     },
     {
       "ticker": "NKE",
@@ -418,14 +350,14 @@
         "label": "\u26a0 Flagged",
         "cls": "t-flag",
         "order": 4,
-        "pct": -0.771,
+        "pct": -0.7655,
         "pass": false
       },
       "t90": {
         "label": "\u2197 Moderate",
         "cls": "t-mod",
         "order": 2,
-        "pct": -0.0383,
+        "pct": -0.0262,
         "pass": true
       },
       "revPass": false,
@@ -439,10 +371,78 @@
       "tier": "Dividend Aristocrat",
       "payoutPct": 78.85,
       "payoutFlag": true,
-      "yieldNum": 4.55,
-      "yieldRaw": "4.5%",
+      "yieldNum": 4.72,
+      "yieldRaw": "4.7%",
       "statusKey": "border",
-      "note": "5yr: -77.1% \u00b7 90d: -3.8% \u00b7 Rev: -4.3% YoY \u00b7 Div streak: 34 yrs \u00b7 3Y div CAGR: +8.7% \u00b7 Payout: 78.8% \u26a0"
+      "note": "5yr: -76.5% \u00b7 90d: -2.6% \u00b7 Rev: -4.3% YoY \u00b7 Div streak: 34 yrs \u00b7 3Y div CAGR: +8.7% \u00b7 Payout: 78.8% \u26a0"
+    },
+    {
+      "ticker": "KMB",
+      "company": "Kimberly-Clark Corporation",
+      "sector": "Consumer Defensive",
+      "t5": {
+        "label": "\u2197 Moderate",
+        "cls": "t-mod",
+        "order": 2,
+        "pct": -0.0426,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.1311,
+        "pass": true
+      },
+      "revPass": false,
+      "revPct": -0.004,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 20,
+      "cagr1y": 3.28,
+      "cagr3y": 2.79,
+      "cagr5y": 3.32,
+      "tier": "Dividend Contender",
+      "payoutPct": 97.33,
+      "payoutFlag": true,
+      "yieldNum": 4.65,
+      "yieldRaw": "4.7%",
+      "statusKey": "border",
+      "note": "5yr: -4.3% \u00b7 90d: +13.1% \u00b7 Rev: -0.4% YoY \u00b7 Div streak: 20 yrs \u00b7 3Y div CAGR: +2.8% \u00b7 Payout: 97.3% \u26a0"
+    },
+    {
+      "ticker": "OKE",
+      "company": "ONEOK, Inc.",
+      "sector": "Energy",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 1.077,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2197 Moderate",
+        "cls": "t-mod",
+        "order": 2,
+        "pct": -0.0046,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.443,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 37,
+      "cagr1y": 4.04,
+      "cagr3y": 3.28,
+      "cagr5y": 1.95,
+      "tier": "Dividend Aristocrat",
+      "payoutPct": 65.84,
+      "payoutFlag": false,
+      "yieldNum": 4.64,
+      "yieldRaw": "4.6%",
+      "statusKey": "meets",
+      "note": "5yr: +107.7% \u00b7 90d: -0.5% \u00b7 Rev: +44.3% YoY \u00b7 Div streak: 37 yrs \u00b7 3Y div CAGR: +3.3% \u00b7 Payout: 65.8%"
     },
     {
       "ticker": "TFC",
@@ -452,15 +452,15 @@
         "label": "\u2197 Moderate",
         "cls": "t-mod",
         "order": 2,
-        "pct": -0.0111,
+        "pct": 0.0217,
         "pass": true
       },
       "t90": {
-        "label": "\u2194 Mixed",
-        "cls": "t-mix",
-        "order": 3,
-        "pct": -0.0772,
-        "pass": false
+        "label": "\u2197 Moderate",
+        "cls": "t-mod",
+        "order": 2,
+        "pct": -0.0484,
+        "pass": true
       },
       "revPass": false,
       "revPct": -0.158,
@@ -473,10 +473,10 @@
       "tier": "Dividend Contender",
       "payoutPct": 53.61,
       "payoutFlag": false,
-      "yieldNum": 4.48,
+      "yieldNum": 4.51,
       "yieldRaw": "4.5%",
       "statusKey": "border",
-      "note": "5yr: -1.1% \u00b7 90d: -7.7% \u00b7 Rev: -15.8% YoY \u00b7 Div streak: 11 yrs \u00b7 3Y div CAGR: +1.3% \u00b7 Payout: 53.6%"
+      "note": "5yr: +2.2% \u00b7 90d: -4.8% \u00b7 Rev: -15.8% YoY \u00b7 Div streak: 11 yrs \u00b7 3Y div CAGR: +1.3% \u00b7 Payout: 53.6%"
     },
     {
       "ticker": "CLX",
@@ -486,14 +486,14 @@
         "label": "\u2194 Mixed",
         "cls": "t-mix",
         "order": 3,
-        "pct": -0.1933,
+        "pct": -0.2163,
         "pass": false
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.3089,
+        "pct": 0.3877,
         "pass": true
       },
       "revPass": true,
@@ -507,10 +507,10 @@
       "tier": "Dividend Aristocrat",
       "payoutPct": 89.39,
       "payoutFlag": true,
-      "yieldNum": 4.45,
-      "yieldRaw": "4.5%",
+      "yieldNum": 4.42,
+      "yieldRaw": "4.4%",
       "statusKey": "border",
-      "note": "5yr: -19.3% \u00b7 90d: +30.9% \u00b7 Rev: +33.3% YoY \u00b7 Div streak: 38 yrs \u00b7 3Y div CAGR: +1.7% \u00b7 Payout: 89.4% \u26a0"
+      "note": "5yr: -21.6% \u00b7 90d: +38.8% \u00b7 Rev: +33.3% YoY \u00b7 Div streak: 38 yrs \u00b7 3Y div CAGR: +1.7% \u00b7 Payout: 89.4% \u26a0"
     },
     {
       "ticker": "ES",
@@ -520,14 +520,14 @@
         "label": "\u2197 Moderate",
         "cls": "t-mod",
         "order": 2,
-        "pct": 0.0056,
+        "pct": -0.0168,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0643,
+        "pct": 0.0783,
         "pass": true
       },
       "revPass": false,
@@ -541,10 +541,10 @@
       "tier": "Dividend Aristocrat",
       "payoutPct": 82.19,
       "payoutFlag": false,
-      "yieldNum": 4.33,
+      "yieldNum": 4.31,
       "yieldRaw": "4.3%",
       "statusKey": "border",
-      "note": "5yr: +0.6% \u00b7 90d: +6.4% \u00b7 Rev: -7.5% YoY \u00b7 Div streak: 26 yrs \u00b7 3Y div CAGR: +5.7% \u00b7 Payout: 82.2%"
+      "note": "5yr: -1.7% \u00b7 90d: +7.8% \u00b7 Rev: -7.5% YoY \u00b7 Div streak: 26 yrs \u00b7 3Y div CAGR: +5.7% \u00b7 Payout: 82.2%"
     },
     {
       "ticker": "PEP",
@@ -554,14 +554,14 @@
         "label": "\u2197 Moderate",
         "cls": "t-mod",
         "order": 2,
-        "pct": -0.0472,
+        "pct": -0.0344,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.011,
+        "pct": 0.0723,
         "pass": true
       },
       "revPass": true,
@@ -575,44 +575,10 @@
       "tier": "Dividend Aristocrat",
       "payoutPct": 73.02,
       "payoutFlag": false,
-      "yieldNum": 4.21,
+      "yieldNum": 4.2,
       "yieldRaw": "4.2%",
       "statusKey": "meets",
-      "note": "5yr: -4.7% \u00b7 90d: +1.1% \u00b7 Rev: +5.6% YoY \u00b7 Div streak: 27 yrs \u00b7 3Y div CAGR: +7.5% \u00b7 Payout: 73.0%"
-    },
-    {
-      "ticker": "BMY",
-      "company": "Bristol-Myers Squibb Company",
-      "sector": "Healthcare",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.4002,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.0186,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.069,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 4,
-      "cagr1y": 3.33,
-      "cagr3y": 4.71,
-      "cagr5y": 1.61,
-      "tier": "Dividend Starter",
-      "payoutPct": 55.88,
-      "payoutFlag": false,
-      "yieldNum": 3.99,
-      "yieldRaw": "4.0%",
-      "statusKey": "meets",
-      "note": "5yr: +40.0% \u00b7 90d: +1.9% \u00b7 Rev: +6.9% YoY \u00b7 Div streak: 4 yrs \u00b7 3Y div CAGR: +4.7% \u00b7 Payout: 55.9%"
+      "note": "5yr: -3.4% \u00b7 90d: +7.2% \u00b7 Rev: +5.6% YoY \u00b7 Div streak: 27 yrs \u00b7 3Y div CAGR: +7.5% \u00b7 Payout: 73.0%"
     },
     {
       "ticker": "PAYX",
@@ -622,14 +588,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0944,
+        "pct": 0.0979,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0109,
+        "pct": 0.0083,
         "pass": true
       },
       "revPass": true,
@@ -643,78 +609,10 @@
       "tier": "Dividend Contender",
       "payoutPct": 90.08,
       "payoutFlag": true,
-      "yieldNum": 3.94,
+      "yieldNum": 3.9,
       "yieldRaw": "3.9%",
       "statusKey": "meets",
-      "note": "5yr: +9.4% \u00b7 90d: +1.1% \u00b7 Rev: +5.9% YoY \u00b7 Div streak: 12 yrs \u00b7 3Y div CAGR: +11.7% \u00b7 Payout: 90.1% \u26a0"
-    },
-    {
-      "ticker": "MKC",
-      "company": "McCormick & Company, Incorporated",
-      "sector": "Consumer Defensive",
-      "t5": {
-        "label": "\u26a0 Flagged",
-        "cls": "t-flag",
-        "order": 4,
-        "pct": -0.3868,
-        "pass": false
-      },
-      "t90": {
-        "label": "\u2197 Moderate",
-        "cls": "t-mod",
-        "order": 2,
-        "pct": -0.0305,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.174,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 27,
-      "cagr1y": 7.02,
-      "cagr3y": 6.85,
-      "cagr5y": 7.58,
-      "tier": "Dividend Aristocrat",
-      "payoutPct": 34.18,
-      "payoutFlag": false,
-      "yieldNum": 3.91,
-      "yieldRaw": "3.9%",
-      "statusKey": "border",
-      "note": "5yr: -38.7% \u00b7 90d: -3.0% \u00b7 Rev: +17.4% YoY \u00b7 Div streak: 27 yrs \u00b7 3Y div CAGR: +6.8% \u00b7 Payout: 34.2%"
-    },
-    {
-      "ticker": "AMT",
-      "company": "American Tower Corporation",
-      "sector": "Real Estate",
-      "t5": {
-        "label": "\u2194 Mixed",
-        "cls": "t-mix",
-        "order": 3,
-        "pct": -0.1949,
-        "pass": false
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.0603,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.025,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 14,
-      "cagr1y": 4.94,
-      "cagr3y": 5.08,
-      "cagr5y": 8.46,
-      "tier": "Dividend Contender",
-      "payoutPct": 99.58,
-      "payoutFlag": true,
-      "yieldNum": 3.89,
-      "yieldRaw": "3.9%",
-      "statusKey": "border",
-      "note": "5yr: -19.5% \u00b7 90d: +6.0% \u00b7 Rev: +2.5% YoY \u00b7 Div streak: 14 yrs \u00b7 3Y div CAGR: +5.1% \u00b7 Payout: 99.6% \u26a0"
+      "note": "5yr: +9.8% \u00b7 90d: +0.8% \u00b7 Rev: +5.9% YoY \u00b7 Div streak: 12 yrs \u00b7 3Y div CAGR: +11.7% \u00b7 Payout: 90.1% \u26a0"
     },
     {
       "ticker": "D",
@@ -724,14 +622,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1281,
+        "pct": 0.1255,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0726,
+        "pct": 0.0929,
         "pass": true
       },
       "revPass": true,
@@ -748,7 +646,41 @@
       "yieldNum": 3.86,
       "yieldRaw": "3.9%",
       "statusKey": "meets",
-      "note": "5yr: +12.8% \u00b7 90d: +7.3% \u00b7 Rev: +24.1% YoY \u00b7 Div streak: 4 yrs \u00b7 3Y div CAGR: +0.0% \u00b7 Payout: 88.1% \u26a0"
+      "note": "5yr: +12.6% \u00b7 90d: +9.3% \u00b7 Rev: +24.1% YoY \u00b7 Div streak: 4 yrs \u00b7 3Y div CAGR: +0.0% \u00b7 Payout: 88.1% \u26a0"
+    },
+    {
+      "ticker": "MKC",
+      "company": "McCormick & Company, Incorporated",
+      "sector": "Consumer Defensive",
+      "t5": {
+        "label": "\u26a0 Flagged",
+        "cls": "t-flag",
+        "order": 4,
+        "pct": -0.4043,
+        "pass": false
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.0316,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.174,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 27,
+      "cagr1y": 7.02,
+      "cagr3y": 6.85,
+      "cagr5y": 7.58,
+      "tier": "Dividend Aristocrat",
+      "payoutPct": 34.18,
+      "payoutFlag": false,
+      "yieldNum": 3.85,
+      "yieldRaw": "3.9%",
+      "statusKey": "border",
+      "note": "5yr: -40.4% \u00b7 90d: +3.2% \u00b7 Rev: +17.4% YoY \u00b7 Div streak: 27 yrs \u00b7 3Y div CAGR: +6.8% \u00b7 Payout: 34.2%"
     },
     {
       "ticker": "SPG",
@@ -758,14 +690,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.9621,
+        "pct": 0.9758,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1312,
+        "pct": 0.1238,
         "pass": true
       },
       "revPass": true,
@@ -779,10 +711,44 @@
       "tier": "Dividend Starter",
       "payoutPct": 64.26,
       "payoutFlag": false,
-      "yieldNum": 3.86,
-      "yieldRaw": "3.9%",
+      "yieldNum": 3.83,
+      "yieldRaw": "3.8%",
       "statusKey": "meets",
-      "note": "5yr: +96.2% \u00b7 90d: +13.1% \u00b7 Rev: +13.3% YoY \u00b7 Div streak: 4 yrs \u00b7 3Y div CAGR: +7.4% \u00b7 Payout: 64.3%"
+      "note": "5yr: +97.6% \u00b7 90d: +12.4% \u00b7 Rev: +13.3% YoY \u00b7 Div streak: 4 yrs \u00b7 3Y div CAGR: +7.4% \u00b7 Payout: 64.3%"
+    },
+    {
+      "ticker": "AMT",
+      "company": "American Tower Corporation",
+      "sector": "Real Estate",
+      "t5": {
+        "label": "\u2194 Mixed",
+        "cls": "t-mix",
+        "order": 3,
+        "pct": -0.2034,
+        "pass": false
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.0971,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.025,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 14,
+      "cagr1y": 4.94,
+      "cagr3y": 5.08,
+      "cagr5y": 8.46,
+      "tier": "Dividend Contender",
+      "payoutPct": 99.58,
+      "payoutFlag": true,
+      "yieldNum": 3.77,
+      "yieldRaw": "3.8%",
+      "statusKey": "border",
+      "note": "5yr: -20.3% \u00b7 90d: +9.7% \u00b7 Rev: +2.5% YoY \u00b7 Div streak: 14 yrs \u00b7 3Y div CAGR: +5.1% \u00b7 Payout: 99.6% \u26a0"
     },
     {
       "ticker": "USB",
@@ -792,14 +758,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.2228,
+        "pct": 0.2553,
         "pass": true
       },
       "t90": {
         "label": "\u2194 Mixed",
         "cls": "t-mix",
         "order": 3,
-        "pct": -0.0892,
+        "pct": -0.0563,
         "pass": false
       },
       "revPass": true,
@@ -813,10 +779,10 @@
       "tier": "Dividend Contender",
       "payoutPct": 40.86,
       "payoutFlag": false,
-      "yieldNum": 3.69,
+      "yieldNum": 3.7,
       "yieldRaw": "3.7%",
       "statusKey": "monitor",
-      "note": "5yr: +22.3% \u00b7 90d: -8.9% \u00b7 Rev: +8.4% YoY \u00b7 Div streak: 16 yrs \u00b7 3Y div CAGR: +2.8% \u00b7 Payout: 40.9%"
+      "note": "5yr: +25.5% \u00b7 90d: -5.6% \u00b7 Rev: +8.4% YoY \u00b7 Div streak: 16 yrs \u00b7 3Y div CAGR: +2.8% \u00b7 Payout: 40.9%"
     },
     {
       "ticker": "EXC",
@@ -826,14 +792,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.4177,
+        "pct": 0.4413,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0648,
+        "pct": 0.1025,
         "pass": true
       },
       "revPass": true,
@@ -847,10 +813,10 @@
       "tier": "Dividend Contender",
       "payoutPct": 64.84,
       "payoutFlag": false,
-      "yieldNum": 3.62,
+      "yieldNum": 3.61,
       "yieldRaw": "3.6%",
       "statusKey": "meets",
-      "note": "5yr: +41.8% \u00b7 90d: +6.5% \u00b7 Rev: +9.2% YoY \u00b7 Div streak: 11 yrs \u00b7 3Y div CAGR: +5.8% \u00b7 Payout: 64.8%"
+      "note": "5yr: +44.1% \u00b7 90d: +10.2% \u00b7 Rev: +9.2% YoY \u00b7 Div streak: 11 yrs \u00b7 3Y div CAGR: +5.8% \u00b7 Payout: 64.8%"
     },
     {
       "ticker": "KMI",
@@ -860,14 +826,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 1.6504,
+        "pct": 1.7559,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0757,
+        "pct": 0.0466,
         "pass": true
       },
       "revPass": true,
@@ -881,10 +847,10 @@
       "tier": "Dividend Challenger",
       "payoutPct": 72.84,
       "payoutFlag": false,
-      "yieldNum": 3.58,
+      "yieldNum": 3.57,
       "yieldRaw": "3.6%",
       "statusKey": "meets",
-      "note": "5yr: +165.0% \u00b7 90d: +7.6% \u00b7 Rev: +9.3% YoY \u00b7 Div streak: 9 yrs \u00b7 3Y div CAGR: +1.9% \u00b7 Payout: 72.8%"
+      "note": "5yr: +175.6% \u00b7 90d: +4.7% \u00b7 Rev: +9.3% YoY \u00b7 Div streak: 9 yrs \u00b7 3Y div CAGR: +1.9% \u00b7 Payout: 72.8%"
     },
     {
       "ticker": "PSA",
@@ -894,14 +860,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.2128,
+        "pct": 0.1614,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1506,
+        "pct": 0.1409,
         "pass": true
       },
       "revPass": true,
@@ -915,10 +881,10 @@
       "tier": "No Streak",
       "payoutPct": 126.18,
       "payoutFlag": true,
-      "yieldNum": 3.58,
-      "yieldRaw": "3.6%",
+      "yieldNum": 3.55,
+      "yieldRaw": "3.5%",
       "statusKey": "border",
-      "note": "5yr: +21.3% \u00b7 90d: +15.1% \u00b7 Rev: +10.8% YoY \u00b7 Div streak: 2 yrs \u00b7 3Y div CAGR: -17.2% \u00b7 Payout: 126.2% \u26a0"
+      "note": "5yr: +16.1% \u00b7 90d: +14.1% \u00b7 Rev: +10.8% YoY \u00b7 Div streak: 2 yrs \u00b7 3Y div CAGR: -17.2% \u00b7 Payout: 126.2% \u26a0"
     },
     {
       "ticker": "OMC",
@@ -928,14 +894,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.5836,
+        "pct": 0.546,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.201,
+        "pct": 0.2334,
         "pass": true
       },
       "revPass": true,
@@ -949,10 +915,78 @@
       "tier": "Dividend Aristocrat",
       "payoutPct": 323.23,
       "payoutFlag": true,
-      "yieldNum": 3.47,
-      "yieldRaw": "3.5%",
+      "yieldNum": 3.42,
+      "yieldRaw": "3.4%",
       "statusKey": "meets",
-      "note": "5yr: +58.4% \u00b7 90d: +20.1% \u00b7 Rev: +59.1% YoY \u00b7 Div streak: 39 yrs \u00b7 3Y div CAGR: +1.2% \u00b7 Payout: 323.2% \u26a0"
+      "note": "5yr: +54.6% \u00b7 90d: +23.3% \u00b7 Rev: +59.1% YoY \u00b7 Div streak: 39 yrs \u00b7 3Y div CAGR: +1.2% \u00b7 Payout: 323.2% \u26a0"
+    },
+    {
+      "ticker": "HON",
+      "company": "Honeywell International Inc.",
+      "sector": "Industrials",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.2567,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.1187,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.013,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 31,
+      "cagr1y": 6.47,
+      "cagr3y": 5.43,
+      "cagr5y": 5.09,
+      "tier": "Dividend Aristocrat",
+      "payoutPct": 38.87,
+      "payoutFlag": false,
+      "yieldNum": 3.37,
+      "yieldRaw": "3.4%",
+      "statusKey": "meets",
+      "note": "5yr: +25.7% \u00b7 90d: +11.9% \u00b7 Rev: +1.3% YoY \u00b7 Div streak: 31 yrs \u00b7 3Y div CAGR: +5.4% \u00b7 Payout: 38.9%"
+    },
+    {
+      "ticker": "PNC",
+      "company": "The PNC Financial Services Group, Inc.",
+      "sector": "Financials",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.2881,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2194 Mixed",
+        "cls": "t-mix",
+        "order": 3,
+        "pct": -0.0874,
+        "pass": false
+      },
+      "revPass": true,
+      "revPct": 0.109,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 15,
+      "cagr1y": 4.76,
+      "cagr3y": 4.7,
+      "cagr5y": 7.49,
+      "tier": "Dividend Contender",
+      "payoutPct": 37.81,
+      "payoutFlag": false,
+      "yieldNum": 3.34,
+      "yieldRaw": "3.3%",
+      "statusKey": "monitor",
+      "note": "5yr: +28.8% \u00b7 90d: -8.7% \u00b7 Rev: +10.9% YoY \u00b7 Div streak: 15 yrs \u00b7 3Y div CAGR: +4.7% \u00b7 Payout: 37.8%"
     },
     {
       "ticker": "CVX",
@@ -962,14 +996,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 1.1851,
+        "pct": 1.2733,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0,
+        "pct": 0.0204,
         "pass": true
       },
       "revPass": true,
@@ -986,75 +1020,7 @@
       "yieldNum": 3.32,
       "yieldRaw": "3.3%",
       "statusKey": "meets",
-      "note": "5yr: +118.5% \u00b7 90d: +0.0% \u00b7 Rev: +34.8% YoY \u00b7 Div streak: 45 yrs \u00b7 3Y div CAGR: +6.4% \u00b7 Payout: 51.8%"
-    },
-    {
-      "ticker": "PNC",
-      "company": "The PNC Financial Services Group, Inc.",
-      "sector": "Financials",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.2739,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2194 Mixed",
-        "cls": "t-mix",
-        "order": 3,
-        "pct": -0.1195,
-        "pass": false
-      },
-      "revPass": true,
-      "revPct": 0.109,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 15,
-      "cagr1y": 4.76,
-      "cagr3y": 4.7,
-      "cagr5y": 7.49,
-      "tier": "Dividend Contender",
-      "payoutPct": 37.81,
-      "payoutFlag": false,
-      "yieldNum": 3.31,
-      "yieldRaw": "3.3%",
-      "statusKey": "monitor",
-      "note": "5yr: +27.4% \u00b7 90d: -11.9% \u00b7 Rev: +10.9% YoY \u00b7 Div streak: 15 yrs \u00b7 3Y div CAGR: +4.7% \u00b7 Payout: 37.8%"
-    },
-    {
-      "ticker": "HON",
-      "company": "Honeywell International Inc.",
-      "sector": "Industrials",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.2546,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.1652,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.013,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 31,
-      "cagr1y": 6.47,
-      "cagr3y": 5.43,
-      "cagr5y": 5.09,
-      "tier": "Dividend Aristocrat",
-      "payoutPct": 38.87,
-      "payoutFlag": false,
-      "yieldNum": 3.3,
-      "yieldRaw": "3.3%",
-      "statusKey": "meets",
-      "note": "5yr: +25.5% \u00b7 90d: +16.5% \u00b7 Rev: +1.3% YoY \u00b7 Div streak: 31 yrs \u00b7 3Y div CAGR: +5.4% \u00b7 Payout: 38.9%"
+      "note": "5yr: +127.3% \u00b7 90d: +2.0% \u00b7 Rev: +34.8% YoY \u00b7 Div streak: 45 yrs \u00b7 3Y div CAGR: +6.4% \u00b7 Payout: 51.8%"
     },
     {
       "ticker": "PLD",
@@ -1064,15 +1030,15 @@
         "label": "\u2197 Moderate",
         "cls": "t-mod",
         "order": 2,
-        "pct": -0.0661,
+        "pct": -0.0864,
         "pass": true
       },
       "t90": {
-        "label": "\u2197 Moderate",
-        "cls": "t-mod",
-        "order": 2,
-        "pct": -0.048,
-        "pass": true
+        "label": "\u2194 Mixed",
+        "cls": "t-mix",
+        "order": 3,
+        "pct": -0.0538,
+        "pass": false
       },
       "revPass": true,
       "revPct": 0.102,
@@ -1085,10 +1051,10 @@
       "tier": "Dividend Contender",
       "payoutPct": 92.95,
       "payoutFlag": true,
-      "yieldNum": 3.3,
+      "yieldNum": 3.29,
       "yieldRaw": "3.3%",
-      "statusKey": "meets",
-      "note": "5yr: -6.6% \u00b7 90d: -4.8% \u00b7 Rev: +10.2% YoY \u00b7 Div streak: 16 yrs \u00b7 3Y div CAGR: +8.5% \u00b7 Payout: 93.0% \u26a0"
+      "statusKey": "monitor",
+      "note": "5yr: -8.6% \u00b7 90d: -5.4% \u00b7 Rev: +10.2% YoY \u00b7 Div streak: 16 yrs \u00b7 3Y div CAGR: +8.5% \u00b7 Payout: 93.0% \u26a0"
     },
     {
       "ticker": "DUK",
@@ -1098,14 +1064,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.5719,
+        "pct": 0.5524,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1128,
+        "pct": 0.1334,
         "pass": true
       },
       "revPass": true,
@@ -1119,10 +1085,10 @@
       "tier": "Dividend Contender",
       "payoutPct": 62.76,
       "payoutFlag": false,
-      "yieldNum": 3.26,
-      "yieldRaw": "3.3%",
+      "yieldNum": 3.24,
+      "yieldRaw": "3.2%",
       "statusKey": "meets",
-      "note": "5yr: +57.2% \u00b7 90d: +11.3% \u00b7 Rev: +6.6% YoY \u00b7 Div streak: 19 yrs \u00b7 3Y div CAGR: +2.0% \u00b7 Payout: 62.8%"
+      "note": "5yr: +55.2% \u00b7 90d: +13.3% \u00b7 Rev: +6.6% YoY \u00b7 Div streak: 19 yrs \u00b7 3Y div CAGR: +2.0% \u00b7 Payout: 62.8%"
     },
     {
       "ticker": "HSY",
@@ -1132,14 +1098,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.085,
+        "pct": 0.1049,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0346,
+        "pct": 0.0819,
         "pass": true
       },
       "revPass": true,
@@ -1153,44 +1119,10 @@
       "tier": "Dividend Aristocrat",
       "payoutPct": 64.77,
       "payoutFlag": false,
-      "yieldNum": 3.24,
+      "yieldNum": 3.21,
       "yieldRaw": "3.2%",
       "statusKey": "meets",
-      "note": "5yr: +8.5% \u00b7 90d: +3.5% \u00b7 Rev: +3.0% YoY \u00b7 Div streak: 34 yrs \u00b7 3Y div CAGR: +12.3% \u00b7 Payout: 64.8%"
-    },
-    {
-      "ticker": "PM",
-      "company": "Philip Morris International Inc.",
-      "sector": "Consumer Defensive",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 1.6485,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.0003,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.055,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 13,
-      "cagr1y": 6.42,
-      "cagr3y": 3.82,
-      "cagr5y": 3.54,
-      "tier": "Dividend Contender",
-      "payoutPct": 87.74,
-      "payoutFlag": true,
-      "yieldNum": 3.2,
-      "yieldRaw": "3.2%",
-      "statusKey": "meets",
-      "note": "5yr: +164.8% \u00b7 90d: +0.0% \u00b7 Rev: +5.5% YoY \u00b7 Div streak: 13 yrs \u00b7 3Y div CAGR: +3.8% \u00b7 Payout: 87.7% \u26a0"
+      "note": "5yr: +10.5% \u00b7 90d: +8.2% \u00b7 Rev: +3.0% YoY \u00b7 Div streak: 34 yrs \u00b7 3Y div CAGR: +12.3% \u00b7 Payout: 64.8%"
     },
     {
       "ticker": "SRE",
@@ -1200,14 +1132,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.5069,
+        "pct": 0.5079,
         "pass": true
       },
       "t90": {
-        "label": "\u2197 Moderate",
-        "cls": "t-mod",
-        "order": 2,
-        "pct": -0.0117,
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.0144,
         "pass": true
       },
       "revPass": true,
@@ -1224,7 +1156,41 @@
       "yieldNum": 3.19,
       "yieldRaw": "3.2%",
       "statusKey": "meets",
-      "note": "5yr: +50.7% \u00b7 90d: -1.2% \u00b7 Rev: +1.3% YoY \u00b7 Div streak: 18 yrs \u00b7 3Y div CAGR: +4.0% \u00b7 Payout: 56.0%"
+      "note": "5yr: +50.8% \u00b7 90d: +1.4% \u00b7 Rev: +1.3% YoY \u00b7 Div streak: 18 yrs \u00b7 3Y div CAGR: +4.0% \u00b7 Payout: 56.0%"
+    },
+    {
+      "ticker": "PM",
+      "company": "Philip Morris International Inc.",
+      "sector": "Consumer Defensive",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 1.5445,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.0103,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.055,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 13,
+      "cagr1y": 6.42,
+      "cagr3y": 3.82,
+      "cagr5y": 3.54,
+      "tier": "Dividend Contender",
+      "payoutPct": 87.74,
+      "payoutFlag": true,
+      "yieldNum": 3.15,
+      "yieldRaw": "3.1%",
+      "statusKey": "meets",
+      "note": "5yr: +154.4% \u00b7 90d: +1.0% \u00b7 Rev: +5.5% YoY \u00b7 Div streak: 13 yrs \u00b7 3Y div CAGR: +3.8% \u00b7 Payout: 87.7% \u26a0"
     },
     {
       "ticker": "PPL",
@@ -1234,14 +1200,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.4573,
+        "pct": 0.4126,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.048,
+        "pct": 0.0684,
         "pass": true
       },
       "revPass": true,
@@ -1255,10 +1221,44 @@
       "tier": "Dividend Starter",
       "payoutPct": 64.8,
       "payoutFlag": false,
-      "yieldNum": 3.16,
-      "yieldRaw": "3.2%",
+      "yieldNum": 3.15,
+      "yieldRaw": "3.1%",
       "statusKey": "meets",
-      "note": "5yr: +45.7% \u00b7 90d: +4.8% \u00b7 Rev: +11.5% YoY \u00b7 Div streak: 3 yrs \u00b7 3Y div CAGR: +7.7% \u00b7 Payout: 64.8%"
+      "note": "5yr: +41.3% \u00b7 90d: +6.8% \u00b7 Rev: +11.5% YoY \u00b7 Div streak: 3 yrs \u00b7 3Y div CAGR: +7.7% \u00b7 Payout: 64.8%"
+    },
+    {
+      "ticker": "ADM",
+      "company": "Archer-Daniels-Midland Company",
+      "sector": "Consumer Defensive",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.1451,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u26a0 Flagged",
+        "cls": "t-flag",
+        "order": 4,
+        "pct": -0.234,
+        "pass": false
+      },
+      "revPass": true,
+      "revPct": 0.096,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 27,
+      "cagr1y": 2.0,
+      "cagr3y": 8.44,
+      "cagr5y": 7.21,
+      "tier": "Dividend Aristocrat",
+      "payoutPct": 40.43,
+      "payoutFlag": false,
+      "yieldNum": 3.14,
+      "yieldRaw": "3.1%",
+      "statusKey": "monitor",
+      "note": "5yr: +14.5% \u00b7 90d: -23.4% \u00b7 Rev: +9.6% YoY \u00b7 Div streak: 27 yrs \u00b7 3Y div CAGR: +8.4% \u00b7 Payout: 40.4%"
     },
     {
       "ticker": "WEC",
@@ -1268,14 +1268,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.5104,
+        "pct": 0.4694,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1387,
+        "pct": 0.165,
         "pass": true
       },
       "revPass": true,
@@ -1292,41 +1292,7 @@
       "yieldNum": 3.14,
       "yieldRaw": "3.1%",
       "statusKey": "meets",
-      "note": "5yr: +51.0% \u00b7 90d: +13.9% \u00b7 Rev: +8.9% YoY \u00b7 Div streak: 24 yrs \u00b7 3Y div CAGR: +7.0% \u00b7 Payout: 68.2%"
-    },
-    {
-      "ticker": "CVS",
-      "company": "CVS Health Corporation",
-      "sector": "Healthcare",
-      "t5": {
-        "label": "\u2197 Moderate",
-        "cls": "t-mod",
-        "order": 2,
-        "pct": 0.0261,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2194 Mixed",
-        "cls": "t-mix",
-        "order": 3,
-        "pct": -0.0869,
-        "pass": false
-      },
-      "revPass": true,
-      "revPct": 0.054,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 28,
-      "cagr1y": 0.0,
-      "cagr3y": 6.53,
-      "cagr5y": 5.87,
-      "tier": "Dividend Aristocrat",
-      "payoutPct": 30.89,
-      "payoutFlag": false,
-      "yieldNum": 3.12,
-      "yieldRaw": "3.1%",
-      "statusKey": "monitor",
-      "note": "5yr: +2.6% \u00b7 90d: -8.7% \u00b7 Rev: +5.4% YoY \u00b7 Div streak: 28 yrs \u00b7 3Y div CAGR: +6.5% \u00b7 Payout: 30.9%"
+      "note": "5yr: +46.9% \u00b7 90d: +16.5% \u00b7 Rev: +8.9% YoY \u00b7 Div streak: 24 yrs \u00b7 3Y div CAGR: +7.0% \u00b7 Payout: 68.2%"
     },
     {
       "ticker": "SO",
@@ -1336,14 +1302,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.7625,
+        "pct": 0.7116,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1077,
+        "pct": 0.1261,
         "pass": true
       },
       "revPass": true,
@@ -1357,44 +1323,44 @@
       "tier": "Dividend Aristocrat",
       "payoutPct": 68.49,
       "payoutFlag": false,
-      "yieldNum": 3.12,
+      "yieldNum": 3.13,
       "yieldRaw": "3.1%",
       "statusKey": "meets",
-      "note": "5yr: +76.2% \u00b7 90d: +10.8% \u00b7 Rev: +13.0% YoY \u00b7 Div streak: 43 yrs \u00b7 3Y div CAGR: +2.9% \u00b7 Payout: 68.5%"
+      "note": "5yr: +71.2% \u00b7 90d: +12.6% \u00b7 Rev: +13.0% YoY \u00b7 Div streak: 43 yrs \u00b7 3Y div CAGR: +2.9% \u00b7 Payout: 68.5%"
     },
     {
-      "ticker": "ADM",
-      "company": "Archer-Daniels-Midland Company",
-      "sector": "Consumer Defensive",
+      "ticker": "CVS",
+      "company": "CVS Health Corporation",
+      "sector": "Healthcare",
       "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.2063,
+        "label": "\u2197 Moderate",
+        "cls": "t-mod",
+        "order": 2,
+        "pct": -0.0134,
         "pass": true
       },
       "t90": {
-        "label": "\u26a0 Flagged",
-        "cls": "t-flag",
-        "order": 4,
-        "pct": -0.2295,
+        "label": "\u2194 Mixed",
+        "cls": "t-mix",
+        "order": 3,
+        "pct": -0.0503,
         "pass": false
       },
       "revPass": true,
-      "revPct": 0.096,
+      "revPct": 0.054,
       "revAvail": true,
       "divPass": true,
-      "divStreak": 27,
-      "cagr1y": 2.0,
-      "cagr3y": 8.44,
-      "cagr5y": 7.21,
+      "divStreak": 28,
+      "cagr1y": 0.0,
+      "cagr3y": 6.53,
+      "cagr5y": 5.87,
       "tier": "Dividend Aristocrat",
-      "payoutPct": 40.43,
+      "payoutPct": 30.89,
       "payoutFlag": false,
-      "yieldNum": 3.08,
+      "yieldNum": 3.09,
       "yieldRaw": "3.1%",
       "statusKey": "monitor",
-      "note": "5yr: +20.6% \u00b7 90d: -22.9% \u00b7 Rev: +9.6% YoY \u00b7 Div streak: 27 yrs \u00b7 3Y div CAGR: +8.4% \u00b7 Payout: 40.4%"
+      "note": "5yr: -1.3% \u00b7 90d: -5.0% \u00b7 Rev: +5.4% YoY \u00b7 Div streak: 28 yrs \u00b7 3Y div CAGR: +6.5% \u00b7 Payout: 30.9%"
     },
     {
       "ticker": "AEP",
@@ -1404,14 +1370,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.8453,
+        "pct": 0.7724,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0597,
+        "pct": 0.0778,
         "pass": true
       },
       "revPass": true,
@@ -1425,10 +1391,44 @@
       "tier": "Dividend Contender",
       "payoutPct": 62.09,
       "payoutFlag": false,
-      "yieldNum": 2.92,
+      "yieldNum": 2.93,
       "yieldRaw": "2.9%",
       "statusKey": "meets",
-      "note": "5yr: +84.5% \u00b7 90d: +6.0% \u00b7 Rev: +13.7% YoY \u00b7 Div streak: 21 yrs \u00b7 3Y div CAGR: +5.7% \u00b7 Payout: 62.1%"
+      "note": "5yr: +77.2% \u00b7 90d: +7.8% \u00b7 Rev: +13.7% YoY \u00b7 Div streak: 21 yrs \u00b7 3Y div CAGR: +5.7% \u00b7 Payout: 62.1%"
+    },
+    {
+      "ticker": "MCHP",
+      "company": "Microchip Technology Incorporated",
+      "sector": "Technology",
+      "t5": {
+        "label": "\u2194 Mixed",
+        "cls": "t-mix",
+        "order": 3,
+        "pct": -0.195,
+        "pass": false
+      },
+      "t90": {
+        "label": "\u26a0 Flagged",
+        "cls": "t-flag",
+        "order": 4,
+        "pct": -0.1666,
+        "pass": false
+      },
+      "revPass": true,
+      "revPct": 0.422,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 14,
+      "cagr1y": 0.5,
+      "cagr3y": 16.27,
+      "cagr5y": 19.85,
+      "tier": "Dividend Contender",
+      "payoutPct": 136.84,
+      "payoutFlag": true,
+      "yieldNum": 2.91,
+      "yieldRaw": "2.9%",
+      "statusKey": "border",
+      "note": "5yr: -19.5% \u00b7 90d: -16.7% \u00b7 Rev: +42.2% YoY \u00b7 Div streak: 14 yrs \u00b7 3Y div CAGR: +16.3% \u00b7 Payout: 136.8% \u26a0"
     },
     {
       "ticker": "ED",
@@ -1438,14 +1438,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.7394,
+        "pct": 0.7139,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1468,
+        "pct": 0.1577,
         "pass": true
       },
       "revPass": true,
@@ -1459,44 +1459,10 @@
       "tier": "Dividend Aristocrat",
       "payoutPct": 56.38,
       "payoutFlag": false,
-      "yieldNum": 2.92,
+      "yieldNum": 2.89,
       "yieldRaw": "2.9%",
       "statusKey": "meets",
-      "note": "5yr: +73.9% \u00b7 90d: +14.7% \u00b7 Rev: +8.5% YoY \u00b7 Div streak: 37 yrs \u00b7 3Y div CAGR: +2.5% \u00b7 Payout: 56.4%"
-    },
-    {
-      "ticker": "XEL",
-      "company": "Xcel Energy Inc.",
-      "sector": "Utilities",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.4428,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.091,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.066,
-      "revAvail": true,
-      "divPass": false,
-      "divStreak": 1,
-      "cagr1y": 72.02,
-      "cagr3y": 13.15,
-      "cagr5y": 10.46,
-      "tier": "No Streak",
-      "payoutPct": 54.72,
-      "payoutFlag": false,
-      "yieldNum": 2.85,
-      "yieldRaw": "2.9%",
-      "statusKey": "border",
-      "note": "5yr: +44.3% \u00b7 90d: +9.1% \u00b7 Rev: +6.6% YoY \u00b7 Div streak: 1 yr \u00b7 3Y div CAGR: +13.2% \u00b7 Payout: 54.7%"
+      "note": "5yr: +71.4% \u00b7 90d: +15.8% \u00b7 Rev: +8.5% YoY \u00b7 Div streak: 37 yrs \u00b7 3Y div CAGR: +2.5% \u00b7 Payout: 56.4%"
     },
     {
       "ticker": "DLR",
@@ -1506,14 +1472,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1986,
+        "pct": 0.142,
         "pass": true
       },
       "t90": {
         "label": "\u2194 Mixed",
         "cls": "t-mix",
         "order": 3,
-        "pct": -0.0978,
+        "pct": -0.0863,
         "pass": false
       },
       "revPass": true,
@@ -1527,10 +1493,44 @@
       "tier": "Dividend Contender",
       "payoutPct": 205.91,
       "payoutFlag": true,
-      "yieldNum": 2.85,
+      "yieldNum": 2.88,
       "yieldRaw": "2.9%",
       "statusKey": "monitor",
-      "note": "5yr: +19.9% \u00b7 90d: -9.8% \u00b7 Rev: +20.7% YoY \u00b7 Div streak: 21 yrs \u00b7 3Y div CAGR: +0.0% \u00b7 Payout: 205.9% \u26a0"
+      "note": "5yr: +14.2% \u00b7 90d: -8.6% \u00b7 Rev: +20.7% YoY \u00b7 Div streak: 21 yrs \u00b7 3Y div CAGR: +0.0% \u00b7 Payout: 205.9% \u26a0"
+    },
+    {
+      "ticker": "XEL",
+      "company": "Xcel Energy Inc.",
+      "sector": "Utilities",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.4181,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.1191,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.066,
+      "revAvail": true,
+      "divPass": false,
+      "divStreak": 1,
+      "cagr1y": 72.02,
+      "cagr3y": 13.15,
+      "cagr5y": 10.46,
+      "tier": "No Streak",
+      "payoutPct": 54.72,
+      "payoutFlag": false,
+      "yieldNum": 2.87,
+      "yieldRaw": "2.9%",
+      "statusKey": "border",
+      "note": "5yr: +41.8% \u00b7 90d: +11.9% \u00b7 Rev: +6.6% YoY \u00b7 Div streak: 1 yr \u00b7 3Y div CAGR: +13.2% \u00b7 Payout: 54.7%"
     },
     {
       "ticker": "WMB",
@@ -1540,14 +1540,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 2.3533,
+        "pct": 2.4543,
         "pass": true
       },
       "t90": {
-        "label": "\u2197 Moderate",
-        "cls": "t-mod",
-        "order": 2,
-        "pct": -0.0008,
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.0075,
         "pass": true
       },
       "revPass": true,
@@ -1561,10 +1561,10 @@
       "tier": "Dividend Challenger",
       "payoutPct": 81.69,
       "payoutFlag": true,
-      "yieldNum": 2.81,
+      "yieldNum": 2.84,
       "yieldRaw": "2.8%",
       "statusKey": "meets",
-      "note": "5yr: +235.3% \u00b7 90d: -0.1% \u00b7 Rev: +12.3% YoY \u00b7 Div streak: 8 yrs \u00b7 3Y div CAGR: +5.6% \u00b7 Payout: 81.7% \u26a0"
+      "note": "5yr: +245.4% \u00b7 90d: +0.8% \u00b7 Rev: +12.3% YoY \u00b7 Div streak: 8 yrs \u00b7 3Y div CAGR: +5.6% \u00b7 Payout: 81.7% \u26a0"
     },
     {
       "ticker": "NEE",
@@ -1574,14 +1574,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1106,
+        "pct": 0.0978,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0697,
+        "pct": 0.0895,
         "pass": true
       },
       "revPass": true,
@@ -1598,41 +1598,7 @@
       "yieldNum": 2.79,
       "yieldRaw": "2.8%",
       "statusKey": "meets",
-      "note": "5yr: +11.1% \u00b7 90d: +7.0% \u00b7 Rev: +1.6% YoY \u00b7 Div streak: 30 yrs \u00b7 3Y div CAGR: +10.1% \u00b7 Payout: 43.9%"
-    },
-    {
-      "ticker": "MCHP",
-      "company": "Microchip Technology Incorporated",
-      "sector": "Technology",
-      "t5": {
-        "label": "\u2194 Mixed",
-        "cls": "t-mix",
-        "order": 3,
-        "pct": -0.1807,
-        "pass": false
-      },
-      "t90": {
-        "label": "\u26a0 Flagged",
-        "cls": "t-flag",
-        "order": 4,
-        "pct": -0.1349,
-        "pass": false
-      },
-      "revPass": true,
-      "revPct": 0.422,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 14,
-      "cagr1y": 0.5,
-      "cagr3y": 16.27,
-      "cagr5y": 19.85,
-      "tier": "Dividend Contender",
-      "payoutPct": 136.84,
-      "payoutFlag": true,
-      "yieldNum": 2.72,
-      "yieldRaw": "2.7%",
-      "statusKey": "border",
-      "note": "5yr: -18.1% \u00b7 90d: -13.5% \u00b7 Rev: +42.2% YoY \u00b7 Div streak: 14 yrs \u00b7 3Y div CAGR: +16.3% \u00b7 Payout: 136.8% \u26a0"
+      "note": "5yr: +9.8% \u00b7 90d: +8.9% \u00b7 Rev: +1.6% YoY \u00b7 Div streak: 30 yrs \u00b7 3Y div CAGR: +10.1% \u00b7 Payout: 43.9%"
     },
     {
       "ticker": "EOG",
@@ -1642,14 +1608,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 1.1189,
+        "pct": 1.2089,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.023,
+        "pct": 0.0443,
         "pass": true
       },
       "revPass": true,
@@ -1666,41 +1632,7 @@
       "yieldNum": 2.72,
       "yieldRaw": "2.7%",
       "statusKey": "border",
-      "note": "5yr: +111.9% \u00b7 90d: +2.3% \u00b7 Rev: +42.7% YoY \u00b7 Div streak: 1 yr \u00b7 3Y div CAGR: -23.5% \u00b7 Payout: 26.3%"
-    },
-    {
-      "ticker": "ZTS",
-      "company": "Zoetis Inc.",
-      "sector": "Healthcare",
-      "t5": {
-        "label": "\u26a0 Flagged",
-        "cls": "t-flag",
-        "order": 4,
-        "pct": -0.6291,
-        "pass": false
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.1136,
-        "pass": true
-      },
-      "revPass": false,
-      "revPct": -0.013,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 12,
-      "cagr1y": 15.74,
-      "cagr3y": 15.44,
-      "cagr5y": 20.11,
-      "tier": "Dividend Contender",
-      "payoutPct": 35.24,
-      "payoutFlag": false,
-      "yieldNum": 2.66,
-      "yieldRaw": "2.7%",
-      "statusKey": "border",
-      "note": "5yr: -62.9% \u00b7 90d: +11.4% \u00b7 Rev: -1.3% YoY \u00b7 Div streak: 12 yrs \u00b7 3Y div CAGR: +15.4% \u00b7 Payout: 35.2%"
+      "note": "5yr: +120.9% \u00b7 90d: +4.4% \u00b7 Rev: +42.7% YoY \u00b7 Div streak: 1 yr \u00b7 3Y div CAGR: -23.5% \u00b7 Payout: 26.3%"
     },
     {
       "ticker": "SYY",
@@ -1710,14 +1642,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.2886,
+        "pct": 0.3191,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0053,
+        "pct": 0.0602,
         "pass": true
       },
       "revPass": true,
@@ -1731,10 +1663,10 @@
       "tier": "Dividend Contender",
       "payoutPct": 57.98,
       "payoutFlag": false,
-      "yieldNum": 2.65,
+      "yieldNum": 2.61,
       "yieldRaw": "2.6%",
       "statusKey": "meets",
-      "note": "5yr: +28.9% \u00b7 90d: +0.5% \u00b7 Rev: +2.8% YoY \u00b7 Div streak: 10 yrs \u00b7 3Y div CAGR: +3.0% \u00b7 Payout: 58.0%"
+      "note": "5yr: +31.9% \u00b7 90d: +6.0% \u00b7 Rev: +2.8% YoY \u00b7 Div streak: 10 yrs \u00b7 3Y div CAGR: +3.0% \u00b7 Payout: 58.0%"
     },
     {
       "ticker": "MCD",
@@ -1744,14 +1676,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.2041,
+        "pct": 0.2213,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1307,
+        "pct": 0.1523,
         "pass": true
       },
       "revPass": true,
@@ -1765,27 +1697,27 @@
       "tier": "Dividend King",
       "payoutPct": 58.86,
       "payoutFlag": false,
-      "yieldNum": 2.65,
+      "yieldNum": 2.61,
       "yieldRaw": "2.6%",
       "statusKey": "meets",
-      "note": "5yr: +20.4% \u00b7 90d: +13.1% \u00b7 Rev: +1.1% YoY \u00b7 Div streak: 50 yrs \u00b7 3Y div CAGR: +8.2% \u00b7 Payout: 58.9%"
+      "note": "5yr: +22.1% \u00b7 90d: +15.2% \u00b7 Rev: +1.1% YoY \u00b7 Div streak: 50 yrs \u00b7 3Y div CAGR: +8.2% \u00b7 Payout: 58.9%"
     },
     {
       "ticker": "TGT",
       "company": "Target Corporation",
       "sector": "Consumer Defensive",
       "t5": {
-        "label": "\u2194 Mixed",
-        "cls": "t-mix",
-        "order": 3,
-        "pct": -0.1301,
-        "pass": false
+        "label": "\u2197 Moderate",
+        "cls": "t-mod",
+        "order": 2,
+        "pct": -0.0615,
+        "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1418,
+        "pct": 0.1376,
         "pass": true
       },
       "revPass": true,
@@ -1799,44 +1731,10 @@
       "tier": "Dividend Aristocrat",
       "payoutPct": 42.57,
       "payoutFlag": false,
-      "yieldNum": 2.6,
+      "yieldNum": 2.59,
       "yieldRaw": "2.6%",
-      "statusKey": "border",
-      "note": "5yr: -13.0% \u00b7 90d: +14.2% \u00b7 Rev: +7.1% YoY \u00b7 Div streak: 42 yrs \u00b7 3Y div CAGR: +4.5% \u00b7 Payout: 42.6%"
-    },
-    {
-      "ticker": "XOM",
-      "company": "ExxonMobil Holdings Corporation",
-      "sector": "Energy",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 2.0407,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2197 Moderate",
-        "cls": "t-mod",
-        "order": 2,
-        "pct": -0.0183,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.326,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 42,
-      "cagr1y": 4.17,
-      "cagr3y": 4.06,
-      "cagr5y": 2.82,
-      "tier": "Dividend Aristocrat",
-      "payoutPct": 42.39,
-      "payoutFlag": false,
-      "yieldNum": 2.55,
-      "yieldRaw": "2.5%",
       "statusKey": "meets",
-      "note": "5yr: +204.1% \u00b7 90d: -1.8% \u00b7 Rev: +32.6% YoY \u00b7 Div streak: 42 yrs \u00b7 3Y div CAGR: +4.1% \u00b7 Payout: 42.4%"
+      "note": "5yr: -6.2% \u00b7 90d: +13.8% \u00b7 Rev: +7.1% YoY \u00b7 Div streak: 42 yrs \u00b7 3Y div CAGR: +4.5% \u00b7 Payout: 42.6%"
     },
     {
       "ticker": "MS",
@@ -1846,14 +1744,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 1.0358,
+        "pct": 1.018,
         "pass": true
       },
       "t90": {
         "label": "\u26a0 Flagged",
         "cls": "t-flag",
         "order": 4,
-        "pct": -0.1974,
+        "pct": -0.1692,
         "pass": false
       },
       "revPass": true,
@@ -1867,10 +1765,78 @@
       "tier": "Dividend Contender",
       "payoutPct": 32.91,
       "payoutFlag": false,
-      "yieldNum": 2.52,
-      "yieldRaw": "2.5%",
+      "yieldNum": 2.58,
+      "yieldRaw": "2.6%",
       "statusKey": "monitor",
-      "note": "5yr: +103.6% \u00b7 90d: -19.7% \u00b7 Rev: +10.8% YoY \u00b7 Div streak: 15 yrs \u00b7 3Y div CAGR: +9.3% \u00b7 Payout: 32.9%"
+      "note": "5yr: +101.8% \u00b7 90d: -16.9% \u00b7 Rev: +10.8% YoY \u00b7 Div streak: 15 yrs \u00b7 3Y div CAGR: +9.3% \u00b7 Payout: 32.9%"
+    },
+    {
+      "ticker": "ZTS",
+      "company": "Zoetis Inc.",
+      "sector": "Healthcare",
+      "t5": {
+        "label": "\u26a0 Flagged",
+        "cls": "t-flag",
+        "order": 4,
+        "pct": -0.6218,
+        "pass": false
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.1748,
+        "pass": true
+      },
+      "revPass": false,
+      "revPct": -0.013,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 12,
+      "cagr1y": 15.74,
+      "cagr3y": 15.44,
+      "cagr5y": 20.11,
+      "tier": "Dividend Contender",
+      "payoutPct": 35.24,
+      "payoutFlag": false,
+      "yieldNum": 2.56,
+      "yieldRaw": "2.6%",
+      "statusKey": "border",
+      "note": "5yr: -62.2% \u00b7 90d: +17.5% \u00b7 Rev: -1.3% YoY \u00b7 Div streak: 12 yrs \u00b7 3Y div CAGR: +15.4% \u00b7 Payout: 35.2%"
+    },
+    {
+      "ticker": "XOM",
+      "company": "ExxonMobil Holdings Corporation",
+      "sector": "Energy",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 2.196,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2197 Moderate",
+        "cls": "t-mod",
+        "order": 2,
+        "pct": -0.0022,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.326,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 42,
+      "cagr1y": 4.17,
+      "cagr3y": 4.06,
+      "cagr5y": 2.82,
+      "tier": "Dividend Aristocrat",
+      "payoutPct": 42.39,
+      "payoutFlag": false,
+      "yieldNum": 2.54,
+      "yieldRaw": "2.5%",
+      "statusKey": "meets",
+      "note": "5yr: +219.6% \u00b7 90d: -0.2% \u00b7 Rev: +32.6% YoY \u00b7 Div streak: 42 yrs \u00b7 3Y div CAGR: +4.1% \u00b7 Payout: 42.4%"
     },
     {
       "ticker": "TMUS",
@@ -1880,15 +1846,15 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.5555,
+        "pct": 0.4928,
         "pass": true
       },
       "t90": {
-        "label": "\u2194 Mixed",
-        "cls": "t-mix",
-        "order": 3,
-        "pct": -0.069,
-        "pass": false
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.0112,
+        "pass": true
       },
       "revPass": true,
       "revPct": 0.074,
@@ -1901,10 +1867,10 @@
       "tier": "No Streak",
       "payoutPct": 39.34,
       "payoutFlag": false,
-      "yieldNum": 2.51,
+      "yieldNum": 2.52,
       "yieldRaw": "2.5%",
       "statusKey": "border",
-      "note": "5yr: +55.5% \u00b7 90d: -6.9% \u00b7 Rev: +7.4% YoY \u00b7 Div streak: 2 yrs \u00b7 3Y div CAGR: -3.4% \u00b7 Payout: 39.3%"
+      "note": "5yr: +49.3% \u00b7 90d: +1.1% \u00b7 Rev: +7.4% YoY \u00b7 Div streak: 2 yrs \u00b7 3Y div CAGR: -3.4% \u00b7 Payout: 39.3%"
     },
     {
       "ticker": "DRI",
@@ -1914,14 +1880,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.8865,
+        "pct": 1.0114,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1657,
+        "pct": 0.1481,
         "pass": true
       },
       "revPass": true,
@@ -1935,78 +1901,10 @@
       "tier": "Dividend Challenger",
       "payoutPct": 59.42,
       "payoutFlag": false,
-      "yieldNum": 2.51,
+      "yieldNum": 2.52,
       "yieldRaw": "2.5%",
       "statusKey": "meets",
-      "note": "5yr: +88.6% \u00b7 90d: +16.6% \u00b7 Rev: +5.1% YoY \u00b7 Div streak: 5 yrs \u00b7 3Y div CAGR: +7.9% \u00b7 Payout: 59.4%"
-    },
-    {
-      "ticker": "ABT",
-      "company": "Abbott Laboratories",
-      "sector": "Healthcare",
-      "t5": {
-        "label": "\u2194 Mixed",
-        "cls": "t-mix",
-        "order": 3,
-        "pct": -0.1505,
-        "pass": false
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.0198,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.145,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 12,
-      "cagr1y": 7.27,
-      "cagr3y": 7.87,
-      "cagr5y": 10.38,
-      "tier": "Dividend Contender",
-      "payoutPct": 92.54,
-      "payoutFlag": true,
-      "yieldNum": 2.47,
-      "yieldRaw": "2.5%",
-      "statusKey": "border",
-      "note": "5yr: -15.0% \u00b7 90d: +2.0% \u00b7 Rev: +14.5% YoY \u00b7 Div streak: 12 yrs \u00b7 3Y div CAGR: +7.9% \u00b7 Payout: 92.5% \u26a0"
-    },
-    {
-      "ticker": "BAC",
-      "company": "Bank of America Corporation",
-      "sector": "Financials",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.179,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u26a0 Flagged",
-        "cls": "t-flag",
-        "order": 4,
-        "pct": -0.2556,
-        "pass": false
-      },
-      "revPass": true,
-      "revPct": 0.034,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 16,
-      "cagr1y": 8.0,
-      "cagr3y": 7.89,
-      "cagr5y": 8.45,
-      "tier": "Dividend Contender",
-      "payoutPct": 27.62,
-      "payoutFlag": false,
-      "yieldNum": 2.46,
-      "yieldRaw": "2.5%",
-      "statusKey": "monitor",
-      "note": "5yr: +17.9% \u00b7 90d: -25.6% \u00b7 Rev: +3.4% YoY \u00b7 Div streak: 16 yrs \u00b7 3Y div CAGR: +7.9% \u00b7 Payout: 27.6%"
+      "note": "5yr: +101.1% \u00b7 90d: +14.8% \u00b7 Rev: +5.1% YoY \u00b7 Div streak: 5 yrs \u00b7 3Y div CAGR: +7.9% \u00b7 Payout: 59.4%"
     },
     {
       "ticker": "IBM",
@@ -2016,14 +1914,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 1.6442,
+        "pct": 1.5317,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1287,
+        "pct": 0.1759,
         "pass": true
       },
       "revPass": true,
@@ -2037,44 +1935,44 @@
       "tier": "Dividend Aristocrat",
       "payoutPct": 57.51,
       "payoutFlag": false,
-      "yieldNum": 2.45,
+      "yieldNum": 2.49,
       "yieldRaw": "2.5%",
       "statusKey": "meets",
-      "note": "5yr: +164.4% \u00b7 90d: +12.9% \u00b7 Rev: +4.7% YoY \u00b7 Div streak: 31 yrs \u00b7 3Y div CAGR: +0.6% \u00b7 Payout: 57.5%"
+      "note": "5yr: +153.2% \u00b7 90d: +17.6% \u00b7 Rev: +4.7% YoY \u00b7 Div streak: 31 yrs \u00b7 3Y div CAGR: +0.6% \u00b7 Payout: 57.5%"
     },
     {
-      "ticker": "PG",
-      "company": "The Procter & Gamble Company",
-      "sector": "Consumer Defensive",
+      "ticker": "BAC",
+      "company": "Bank of America Corporation",
+      "sector": "Financials",
       "t5": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.2875,
+        "pct": 0.2011,
         "pass": true
       },
       "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.2193,
-        "pass": true
+        "label": "\u26a0 Flagged",
+        "cls": "t-flag",
+        "order": 4,
+        "pct": -0.1884,
+        "pass": false
       },
       "revPass": true,
-      "revPct": 0.04,
+      "revPct": 0.034,
       "revAvail": true,
       "divPass": true,
-      "divStreak": 22,
-      "cagr1y": 5.45,
-      "cagr3y": 5.0,
-      "cagr5y": 6.02,
+      "divStreak": 16,
+      "cagr1y": 8.0,
+      "cagr3y": 7.89,
+      "cagr5y": 8.45,
       "tier": "Dividend Contender",
-      "payoutPct": 64.62,
+      "payoutPct": 27.62,
       "payoutFlag": false,
-      "yieldNum": 2.45,
+      "yieldNum": 2.48,
       "yieldRaw": "2.5%",
-      "statusKey": "meets",
-      "note": "5yr: +28.7% \u00b7 90d: +21.9% \u00b7 Rev: +4.0% YoY \u00b7 Div streak: 22 yrs \u00b7 3Y div CAGR: +5.0% \u00b7 Payout: 64.6%"
+      "statusKey": "monitor",
+      "note": "5yr: +20.1% \u00b7 90d: -18.8% \u00b7 Rev: +3.4% YoY \u00b7 Div streak: 16 yrs \u00b7 3Y div CAGR: +7.9% \u00b7 Payout: 27.6%"
     },
     {
       "ticker": "COP",
@@ -2084,14 +1982,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 1.2349,
+        "pct": 1.3683,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0075,
+        "pct": 0.0385,
         "pass": true
       },
       "revPass": true,
@@ -2105,44 +2003,78 @@
       "tier": "No Streak",
       "payoutPct": 35.41,
       "payoutFlag": false,
-      "yieldNum": 2.44,
-      "yieldRaw": "2.4%",
+      "yieldNum": 2.45,
+      "yieldRaw": "2.5%",
       "statusKey": "border",
-      "note": "5yr: +123.5% \u00b7 90d: +0.8% \u00b7 Rev: +29.3% YoY \u00b7 Div streak: 1 yr \u00b7 3Y div CAGR: -13.9% \u00b7 Payout: 35.4%"
+      "note": "5yr: +136.8% \u00b7 90d: +3.9% \u00b7 Rev: +29.3% YoY \u00b7 Div streak: 1 yr \u00b7 3Y div CAGR: -13.9% \u00b7 Payout: 35.4%"
     },
     {
-      "ticker": "ABBV",
-      "company": "AbbVie Inc.",
-      "sector": "Healthcare",
+      "ticker": "PG",
+      "company": "The Procter & Gamble Company",
+      "sector": "Consumer Defensive",
       "t5": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 1.7404,
+        "pct": 0.277,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1265,
+        "pct": 0.2155,
         "pass": true
       },
       "revPass": true,
-      "revPct": 0.103,
+      "revPct": 0.04,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 22,
+      "cagr1y": 5.45,
+      "cagr3y": 5.0,
+      "cagr5y": 6.02,
+      "tier": "Dividend Contender",
+      "payoutPct": 64.62,
+      "payoutFlag": false,
+      "yieldNum": 2.44,
+      "yieldRaw": "2.4%",
+      "statusKey": "meets",
+      "note": "5yr: +27.7% \u00b7 90d: +21.6% \u00b7 Rev: +4.0% YoY \u00b7 Div streak: 22 yrs \u00b7 3Y div CAGR: +5.0% \u00b7 Payout: 64.6%"
+    },
+    {
+      "ticker": "ABT",
+      "company": "Abbott Laboratories",
+      "sector": "Healthcare",
+      "t5": {
+        "label": "\u2194 Mixed",
+        "cls": "t-mix",
+        "order": 3,
+        "pct": -0.1422,
+        "pass": false
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.044,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.145,
       "revAvail": true,
       "divPass": true,
       "divStreak": 12,
-      "cagr1y": 5.81,
-      "cagr3y": 5.17,
-      "cagr5y": 6.81,
+      "cagr1y": 7.27,
+      "cagr3y": 7.87,
+      "cagr5y": 10.38,
       "tier": "Dividend Contender",
-      "payoutPct": 117.35,
+      "payoutPct": 92.54,
       "payoutFlag": true,
-      "yieldNum": 2.42,
+      "yieldNum": 2.43,
       "yieldRaw": "2.4%",
-      "statusKey": "meets",
-      "note": "5yr: +174.0% \u00b7 90d: +12.7% \u00b7 Rev: +10.3% YoY \u00b7 Div streak: 12 yrs \u00b7 3Y div CAGR: +5.2% \u00b7 Payout: 117.3% \u26a0"
+      "statusKey": "border",
+      "note": "5yr: -14.2% \u00b7 90d: +4.4% \u00b7 Rev: +14.5% YoY \u00b7 Div streak: 12 yrs \u00b7 3Y div CAGR: +7.9% \u00b7 Payout: 92.5% \u26a0"
     },
     {
       "ticker": "SLB",
@@ -2152,14 +2084,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.7562,
+        "pct": 0.8285,
         "pass": true
       },
       "t90": {
-        "label": "\u26a0 Flagged",
-        "cls": "t-flag",
-        "order": 4,
-        "pct": -0.127,
+        "label": "\u2194 Mixed",
+        "cls": "t-mix",
+        "order": 3,
+        "pct": -0.0682,
         "pass": false
       },
       "revPass": true,
@@ -2173,10 +2105,44 @@
       "tier": "Dividend Starter",
       "payoutPct": 56.8,
       "payoutFlag": false,
-      "yieldNum": 2.38,
+      "yieldNum": 2.42,
       "yieldRaw": "2.4%",
       "statusKey": "monitor",
-      "note": "5yr: +75.6% \u00b7 90d: -12.7% \u00b7 Rev: +5.8% YoY \u00b7 Div streak: 4 yrs \u00b7 3Y div CAGR: +20.6% \u00b7 Payout: 56.8%"
+      "note": "5yr: +82.8% \u00b7 90d: -6.8% \u00b7 Rev: +5.8% YoY \u00b7 Div streak: 4 yrs \u00b7 3Y div CAGR: +20.6% \u00b7 Payout: 56.8%"
+    },
+    {
+      "ticker": "ABBV",
+      "company": "AbbVie Inc.",
+      "sector": "Healthcare",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 1.6681,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.103,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.103,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 12,
+      "cagr1y": 5.81,
+      "cagr3y": 5.17,
+      "cagr5y": 6.81,
+      "tier": "Dividend Contender",
+      "payoutPct": 117.35,
+      "payoutFlag": true,
+      "yieldNum": 2.39,
+      "yieldRaw": "2.4%",
+      "statusKey": "meets",
+      "note": "5yr: +166.8% \u00b7 90d: +10.3% \u00b7 Rev: +10.3% YoY \u00b7 Div streak: 12 yrs \u00b7 3Y div CAGR: +5.2% \u00b7 Payout: 117.3% \u26a0"
     },
     {
       "ticker": "MRK",
@@ -2186,14 +2152,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 1.3231,
+        "pct": 1.1816,
         "pass": true
       },
       "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.0118,
+        "label": "\u2197 Moderate",
+        "cls": "t-mod",
+        "order": 2,
+        "pct": -0.026,
         "pass": true
       },
       "revPass": true,
@@ -2207,44 +2173,10 @@
       "tier": "Dividend Contender",
       "payoutPct": 343.43,
       "payoutFlag": true,
-      "yieldNum": 2.35,
-      "yieldRaw": "2.4%",
-      "statusKey": "meets",
-      "note": "5yr: +132.3% \u00b7 90d: +1.2% \u00b7 Rev: +4.7% YoY \u00b7 Div streak: 21 yrs \u00b7 3Y div CAGR: +5.4% \u00b7 Payout: 343.4% \u26a0"
-    },
-    {
-      "ticker": "ITW",
-      "company": "Illinois Tool Works Inc.",
-      "sector": "Industrials",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.3402,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.0844,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.044,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 30,
-      "cagr1y": 7.24,
-      "cagr3y": 7.12,
-      "cagr5y": 7.07,
-      "tier": "Dividend Aristocrat",
-      "payoutPct": 58.43,
-      "payoutFlag": false,
-      "yieldNum": 2.29,
+      "yieldNum": 2.32,
       "yieldRaw": "2.3%",
       "statusKey": "meets",
-      "note": "5yr: +34.0% \u00b7 90d: +8.4% \u00b7 Rev: +4.4% YoY \u00b7 Div streak: 30 yrs \u00b7 3Y div CAGR: +7.1% \u00b7 Payout: 58.4%"
+      "note": "5yr: +118.2% \u00b7 90d: -2.6% \u00b7 Rev: +4.7% YoY \u00b7 Div streak: 21 yrs \u00b7 3Y div CAGR: +5.4% \u00b7 Payout: 343.4% \u26a0"
     },
     {
       "ticker": "WFC",
@@ -2254,14 +2186,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.8229,
+        "pct": 0.8848,
         "pass": true
       },
       "t90": {
         "label": "\u2194 Mixed",
         "cls": "t-mix",
         "order": 3,
-        "pct": -0.0992,
+        "pct": -0.0673,
         "pass": false
       },
       "revPass": true,
@@ -2275,10 +2207,10 @@
       "tier": "Dividend Starter",
       "payoutPct": 26.09,
       "payoutFlag": false,
-      "yieldNum": 2.28,
+      "yieldNum": 2.3,
       "yieldRaw": "2.3%",
       "statusKey": "monitor",
-      "note": "5yr: +82.3% \u00b7 90d: -9.9% \u00b7 Rev: +0.4% YoY \u00b7 Div streak: 4 yrs \u00b7 3Y div CAGR: +15.6% \u00b7 Payout: 26.1%"
+      "note": "5yr: +88.5% \u00b7 90d: -6.7% \u00b7 Rev: +0.4% YoY \u00b7 Div streak: 4 yrs \u00b7 3Y div CAGR: +15.6% \u00b7 Payout: 26.1%"
     },
     {
       "ticker": "SBUX",
@@ -2288,14 +2220,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0589,
+        "pct": 0.1339,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1167,
+        "pct": 0.1467,
         "pass": true
       },
       "revPass": false,
@@ -2312,75 +2244,41 @@
       "yieldNum": 2.28,
       "yieldRaw": "2.3%",
       "statusKey": "border",
-      "note": "5yr: +5.9% \u00b7 90d: +11.7% \u00b7 Rev: -4.5% YoY \u00b7 Div streak: 15 yrs \u00b7 3Y div CAGR: +7.0% \u00b7 Payout: 112.2% \u26a0"
+      "note": "5yr: +13.4% \u00b7 90d: +14.7% \u00b7 Rev: -4.5% YoY \u00b7 Div streak: 15 yrs \u00b7 3Y div CAGR: +7.0% \u00b7 Payout: 112.2% \u26a0"
     },
     {
-      "ticker": "PKG",
-      "company": "Packaging Corporation of America",
-      "sector": "Consumer Cyclical",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 1.2253,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.0569,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.125,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 16,
-      "cagr1y": 0.0,
-      "cagr3y": 1.72,
-      "cagr5y": 8.21,
-      "tier": "Dividend Contender",
-      "payoutPct": 67.82,
-      "payoutFlag": false,
-      "yieldNum": 2.24,
-      "yieldRaw": "2.2%",
-      "statusKey": "meets",
-      "note": "5yr: +122.5% \u00b7 90d: +5.7% \u00b7 Rev: +12.5% YoY \u00b7 Div streak: 16 yrs \u00b7 3Y div CAGR: +1.7% \u00b7 Payout: 67.8%"
-    },
-    {
-      "ticker": "LMT",
-      "company": "Lockheed Martin Corporation",
+      "ticker": "ITW",
+      "company": "Illinois Tool Works Inc.",
       "sector": "Industrials",
       "t5": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 1.0623,
+        "pct": 0.3347,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1968,
+        "pct": 0.0546,
         "pass": true
       },
       "revPass": true,
-      "revPct": 0.113,
+      "revPct": 0.044,
       "revAvail": true,
       "divPass": true,
-      "divStreak": 25,
-      "cagr1y": 4.71,
-      "cagr3y": 5.4,
-      "cagr5y": 6.38,
+      "divStreak": 30,
+      "cagr1y": 7.24,
+      "cagr3y": 7.12,
+      "cagr5y": 7.07,
       "tier": "Dividend Aristocrat",
-      "payoutPct": 49.01,
+      "payoutPct": 58.43,
       "payoutFlag": false,
-      "yieldNum": 2.23,
-      "yieldRaw": "2.2%",
+      "yieldNum": 2.27,
+      "yieldRaw": "2.3%",
       "statusKey": "meets",
-      "note": "5yr: +106.2% \u00b7 90d: +19.7% \u00b7 Rev: +11.3% YoY \u00b7 Div streak: 25 yrs \u00b7 3Y div CAGR: +5.4% \u00b7 Payout: 49.0%"
+      "note": "5yr: +33.5% \u00b7 90d: +5.5% \u00b7 Rev: +4.4% YoY \u00b7 Div streak: 30 yrs \u00b7 3Y div CAGR: +7.1% \u00b7 Payout: 58.4%"
     },
     {
       "ticker": "APD",
@@ -2390,14 +2288,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.2256,
+        "pct": 0.1947,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1016,
+        "pct": 0.1123,
         "pass": true
       },
       "revPass": true,
@@ -2411,112 +2309,10 @@
       "tier": "No Streak",
       "payoutPct": 302.09,
       "payoutFlag": true,
-      "yieldNum": 2.23,
-      "yieldRaw": "2.2%",
+      "yieldNum": 2.27,
+      "yieldRaw": "2.3%",
       "statusKey": "border",
-      "note": "5yr: +22.6% \u00b7 90d: +10.2% \u00b7 Rev: +12.3% YoY \u00b7 Div streak: 1 yr \u00b7 3Y div CAGR: +3.3% \u00b7 Payout: 302.1% \u26a0"
-    },
-    {
-      "ticker": "AWK",
-      "company": "American Water Works Company, Inc.",
-      "sector": "Utilities",
-      "t5": {
-        "label": "\u2197 Moderate",
-        "cls": "t-mod",
-        "order": 2,
-        "pct": -0.0066,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.145,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.041,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 12,
-      "cagr1y": 8.19,
-      "cagr3y": 8.16,
-      "cagr5y": 8.61,
-      "tier": "Dividend Contender",
-      "payoutPct": 59.6,
-      "payoutFlag": false,
-      "yieldNum": 2.22,
-      "yieldRaw": "2.2%",
-      "statusKey": "meets",
-      "note": "5yr: -0.7% \u00b7 90d: +14.5% \u00b7 Rev: +4.1% YoY \u00b7 Div streak: 12 yrs \u00b7 3Y div CAGR: +8.2% \u00b7 Payout: 59.6%"
-    },
-    {
-      "ticker": "KO",
-      "company": "The Coca-Cola Company",
-      "sector": "Consumer Defensive",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.9515,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.0894,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.074,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 23,
-      "cagr1y": 5.15,
-      "cagr3y": 5.04,
-      "cagr5y": 4.46,
-      "tier": "Dividend Contender",
-      "payoutPct": 61.95,
-      "payoutFlag": false,
-      "yieldNum": 2.21,
-      "yieldRaw": "2.2%",
-      "statusKey": "meets",
-      "note": "5yr: +95.2% \u00b7 90d: +8.9% \u00b7 Rev: +7.4% YoY \u00b7 Div streak: 23 yrs \u00b7 3Y div CAGR: +5.0% \u00b7 Payout: 62.0%"
-    },
-    {
-      "ticker": "ADP",
-      "company": "Automatic Data Processing, Inc.",
-      "sector": "Technology",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.4985,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.188,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.061,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 23,
-      "cagr1y": 10.1,
-      "cagr3y": 13.09,
-      "cagr5y": 11.54,
-      "tier": "Dividend Contender",
-      "payoutPct": 60.28,
-      "payoutFlag": false,
-      "yieldNum": 2.16,
-      "yieldRaw": "2.2%",
-      "statusKey": "meets",
-      "note": "5yr: +49.9% \u00b7 90d: +18.8% \u00b7 Rev: +6.1% YoY \u00b7 Div streak: 23 yrs \u00b7 3Y div CAGR: +13.1% \u00b7 Payout: 60.3%"
+      "note": "5yr: +19.5% \u00b7 90d: +11.2% \u00b7 Rev: +12.3% YoY \u00b7 Div streak: 1 yr \u00b7 3Y div CAGR: +3.3% \u00b7 Payout: 302.1% \u26a0"
     },
     {
       "ticker": "QCOM",
@@ -2526,14 +2322,14 @@
         "label": "\u2197 Moderate",
         "cls": "t-mod",
         "order": 2,
-        "pct": 0.0093,
+        "pct": -0.015,
         "pass": true
       },
       "t90": {
         "label": "\u2194 Mixed",
         "cls": "t-mix",
         "order": 3,
-        "pct": -0.0818,
+        "pct": -0.1177,
         "pass": false
       },
       "revPass": false,
@@ -2547,10 +2343,44 @@
       "tier": "Dividend Contender",
       "payoutPct": 28.5,
       "payoutFlag": false,
-      "yieldNum": 2.14,
-      "yieldRaw": "2.1%",
+      "yieldNum": 2.23,
+      "yieldRaw": "2.2%",
       "statusKey": "border",
-      "note": "5yr: +0.9% \u00b7 90d: -8.2% \u00b7 Rev: -8.4% YoY \u00b7 Div streak: 23 yrs \u00b7 3Y div CAGR: +6.3% \u00b7 Payout: 28.5%"
+      "note": "5yr: -1.5% \u00b7 90d: -11.8% \u00b7 Rev: -8.4% YoY \u00b7 Div streak: 23 yrs \u00b7 3Y div CAGR: +6.3% \u00b7 Payout: 28.5%"
+    },
+    {
+      "ticker": "PKG",
+      "company": "Packaging Corporation of America",
+      "sector": "Consumer Cyclical",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 1.1723,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.0552,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.125,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 16,
+      "cagr1y": 0.0,
+      "cagr3y": 1.72,
+      "cagr5y": 8.21,
+      "tier": "Dividend Contender",
+      "payoutPct": 67.82,
+      "payoutFlag": false,
+      "yieldNum": 2.22,
+      "yieldRaw": "2.2%",
+      "statusKey": "meets",
+      "note": "5yr: +117.2% \u00b7 90d: +5.5% \u00b7 Rev: +12.5% YoY \u00b7 Div streak: 16 yrs \u00b7 3Y div CAGR: +1.7% \u00b7 Payout: 67.8%"
     },
     {
       "ticker": "GS",
@@ -2560,14 +2390,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 1.3807,
+        "pct": 1.3712,
         "pass": true
       },
       "t90": {
         "label": "\u26a0 Flagged",
         "cls": "t-flag",
         "order": 4,
-        "pct": -0.1944,
+        "pct": -0.1441,
         "pass": false
       },
       "revPass": true,
@@ -2581,10 +2411,146 @@
       "tier": "Dividend Contender",
       "payoutPct": 25.88,
       "payoutFlag": false,
-      "yieldNum": 2.14,
-      "yieldRaw": "2.1%",
+      "yieldNum": 2.2,
+      "yieldRaw": "2.2%",
       "statusKey": "monitor",
-      "note": "5yr: +138.1% \u00b7 90d: -19.4% \u00b7 Rev: +23.3% YoY \u00b7 Div streak: 15 yrs \u00b7 3Y div CAGR: +15.9% \u00b7 Payout: 25.9%"
+      "note": "5yr: +137.1% \u00b7 90d: -14.4% \u00b7 Rev: +23.3% YoY \u00b7 Div streak: 15 yrs \u00b7 3Y div CAGR: +15.9% \u00b7 Payout: 25.9%"
+    },
+    {
+      "ticker": "LMT",
+      "company": "Lockheed Martin Corporation",
+      "sector": "Industrials",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 1.0488,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.166,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.113,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 25,
+      "cagr1y": 4.71,
+      "cagr3y": 5.4,
+      "cagr5y": 6.38,
+      "tier": "Dividend Aristocrat",
+      "payoutPct": 49.01,
+      "payoutFlag": false,
+      "yieldNum": 2.2,
+      "yieldRaw": "2.2%",
+      "statusKey": "meets",
+      "note": "5yr: +104.9% \u00b7 90d: +16.6% \u00b7 Rev: +11.3% YoY \u00b7 Div streak: 25 yrs \u00b7 3Y div CAGR: +5.4% \u00b7 Payout: 49.0%"
+    },
+    {
+      "ticker": "KO",
+      "company": "The Coca-Cola Company",
+      "sector": "Consumer Defensive",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.9276,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.0977,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.074,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 23,
+      "cagr1y": 5.15,
+      "cagr3y": 5.04,
+      "cagr5y": 4.46,
+      "tier": "Dividend Contender",
+      "payoutPct": 61.95,
+      "payoutFlag": false,
+      "yieldNum": 2.19,
+      "yieldRaw": "2.2%",
+      "statusKey": "meets",
+      "note": "5yr: +92.8% \u00b7 90d: +9.8% \u00b7 Rev: +7.4% YoY \u00b7 Div streak: 23 yrs \u00b7 3Y div CAGR: +5.0% \u00b7 Payout: 62.0%"
+    },
+    {
+      "ticker": "AWK",
+      "company": "American Water Works Company, Inc.",
+      "sector": "Utilities",
+      "t5": {
+        "label": "\u2197 Moderate",
+        "cls": "t-mod",
+        "order": 2,
+        "pct": -0.0304,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.177,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.041,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 12,
+      "cagr1y": 8.19,
+      "cagr3y": 8.16,
+      "cagr5y": 8.61,
+      "tier": "Dividend Contender",
+      "payoutPct": 59.6,
+      "payoutFlag": false,
+      "yieldNum": 2.19,
+      "yieldRaw": "2.2%",
+      "statusKey": "meets",
+      "note": "5yr: -3.0% \u00b7 90d: +17.7% \u00b7 Rev: +4.1% YoY \u00b7 Div streak: 12 yrs \u00b7 3Y div CAGR: +8.2% \u00b7 Payout: 59.6%"
+    },
+    {
+      "ticker": "ADP",
+      "company": "Automatic Data Processing, Inc.",
+      "sector": "Technology",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.5553,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.1819,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.061,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 23,
+      "cagr1y": 10.1,
+      "cagr3y": 13.09,
+      "cagr5y": 11.54,
+      "tier": "Dividend Contender",
+      "payoutPct": 60.28,
+      "payoutFlag": false,
+      "yieldNum": 2.12,
+      "yieldRaw": "2.1%",
+      "statusKey": "meets",
+      "note": "5yr: +55.5% \u00b7 90d: +18.2% \u00b7 Rev: +6.1% YoY \u00b7 Div streak: 23 yrs \u00b7 3Y div CAGR: +13.1% \u00b7 Payout: 60.3%"
     },
     {
       "ticker": "CL",
@@ -2594,14 +2560,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.3966,
+        "pct": 0.3475,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1418,
+        "pct": 0.1347,
         "pass": true
       },
       "revPass": true,
@@ -2615,10 +2581,10 @@
       "tier": "Dividend King",
       "payoutPct": 81.71,
       "payoutFlag": true,
-      "yieldNum": 2.13,
+      "yieldNum": 2.12,
       "yieldRaw": "2.1%",
       "statusKey": "meets",
-      "note": "5yr: +39.7% \u00b7 90d: +14.2% \u00b7 Rev: +4.6% YoY \u00b7 Div streak: 52 yrs \u00b7 3Y div CAGR: +3.5% \u00b7 Payout: 81.7% \u26a0"
+      "note": "5yr: +34.8% \u00b7 90d: +13.5% \u00b7 Rev: +4.6% YoY \u00b7 Div streak: 52 yrs \u00b7 3Y div CAGR: +3.5% \u00b7 Payout: 81.7% \u26a0"
     },
     {
       "ticker": "C",
@@ -2628,14 +2594,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 1.2723,
+        "pct": 1.2918,
         "pass": true
       },
       "t90": {
         "label": "\u26a0 Flagged",
         "cls": "t-flag",
         "order": 4,
-        "pct": -0.1561,
+        "pct": -0.1206,
         "pass": false
       },
       "revPass": true,
@@ -2649,10 +2615,10 @@
       "tier": "Dividend Contender",
       "payoutPct": 24.07,
       "payoutFlag": false,
-      "yieldNum": 2.1,
+      "yieldNum": 2.12,
       "yieldRaw": "2.1%",
       "statusKey": "monitor",
-      "note": "5yr: +127.2% \u00b7 90d: -15.6% \u00b7 Rev: +8.0% YoY \u00b7 Div streak: 14 yrs \u00b7 3Y div CAGR: +4.4% \u00b7 Payout: 24.1%"
+      "note": "5yr: +129.2% \u00b7 90d: -12.1% \u00b7 Rev: +8.0% YoY \u00b7 Div streak: 14 yrs \u00b7 3Y div CAGR: +4.4% \u00b7 Payout: 24.1%"
     },
     {
       "ticker": "AMGN",
@@ -2662,14 +2628,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 1.676,
+        "pct": 1.5205,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.2908,
+        "pct": 0.2551,
         "pass": true
       },
       "revPass": true,
@@ -2683,10 +2649,10 @@
       "tier": "Dividend Contender",
       "payoutPct": 57.62,
       "payoutFlag": false,
-      "yieldNum": 2.08,
-      "yieldRaw": "2.1%",
+      "yieldNum": 2.05,
+      "yieldRaw": "2.0%",
       "statusKey": "meets",
-      "note": "5yr: +167.6% \u00b7 90d: +29.1% \u00b7 Rev: +8.5% YoY \u00b7 Div streak: 14 yrs \u00b7 3Y div CAGR: +7.0% \u00b7 Payout: 57.6%"
+      "note": "5yr: +152.0% \u00b7 90d: +25.5% \u00b7 Rev: +8.5% YoY \u00b7 Div streak: 14 yrs \u00b7 3Y div CAGR: +7.0% \u00b7 Payout: 57.6%"
     },
     {
       "ticker": "LOW",
@@ -2696,14 +2662,14 @@
         "label": "\u2197 Moderate",
         "cls": "t-mod",
         "order": 2,
-        "pct": 0.0138,
+        "pct": 0.039,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.2265,
+        "pct": 0.22,
         "pass": true
       },
       "revPass": true,
@@ -2717,44 +2683,44 @@
       "tier": "Dividend Aristocrat",
       "payoutPct": 41.11,
       "payoutFlag": false,
-      "yieldNum": 2.06,
-      "yieldRaw": "2.1%",
+      "yieldNum": 2.05,
+      "yieldRaw": "2.0%",
       "statusKey": "meets",
-      "note": "5yr: +1.4% \u00b7 90d: +22.7% \u00b7 Rev: +9.3% YoY \u00b7 Div streak: 26 yrs \u00b7 3Y div CAGR: +8.3% \u00b7 Payout: 41.1%"
+      "note": "5yr: +3.9% \u00b7 90d: +22.0% \u00b7 Rev: +9.3% YoY \u00b7 Div streak: 26 yrs \u00b7 3Y div CAGR: +8.3% \u00b7 Payout: 41.1%"
     },
     {
-      "ticker": "JNJ",
-      "company": "Johnson & Johnson",
-      "sector": "Healthcare",
+      "ticker": "TXN",
+      "company": "Texas Instruments Incorporated",
+      "sector": "Technology",
       "t5": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.8537,
+        "pct": 0.6943,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0111,
+        "pct": 0.0338,
         "pass": true
       },
       "revPass": true,
-      "revPct": 0.059,
+      "revPct": 0.277,
       "revAvail": true,
       "divPass": true,
-      "divStreak": 63,
-      "cagr1y": 4.68,
-      "cagr3y": 4.92,
-      "cagr5y": 5.25,
-      "tier": "Dividend King",
-      "payoutPct": 80.12,
-      "payoutFlag": true,
-      "yieldNum": 2.0,
+      "divStreak": 27,
+      "cagr1y": 4.56,
+      "cagr3y": 5.45,
+      "cagr5y": 8.13,
+      "tier": "Dividend Aristocrat",
+      "payoutPct": 73.67,
+      "payoutFlag": false,
+      "yieldNum": 2.01,
       "yieldRaw": "2.0%",
       "statusKey": "meets",
-      "note": "5yr: +85.4% \u00b7 90d: +1.1% \u00b7 Rev: +5.9% YoY \u00b7 Div streak: 63 yrs \u00b7 3Y div CAGR: +4.9% \u00b7 Payout: 80.1% \u26a0"
+      "note": "5yr: +69.4% \u00b7 90d: +3.4% \u00b7 Rev: +27.7% YoY \u00b7 Div streak: 27 yrs \u00b7 3Y div CAGR: +5.5% \u00b7 Payout: 73.7%"
     },
     {
       "ticker": "PSX",
@@ -2764,15 +2730,15 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 3.1059,
+        "pct": 3.1499,
         "pass": true
       },
       "t90": {
-        "label": "\u2197 Moderate",
-        "cls": "t-mod",
-        "order": 2,
-        "pct": -0.0316,
-        "pass": true
+        "label": "\u2194 Mixed",
+        "cls": "t-mix",
+        "order": 3,
+        "pct": -0.0794,
+        "pass": false
       },
       "revPass": true,
       "revPct": 0.464,
@@ -2787,8 +2753,8 @@
       "payoutFlag": false,
       "yieldNum": 1.99,
       "yieldRaw": "2.0%",
-      "statusKey": "meets",
-      "note": "5yr: +310.6% \u00b7 90d: -3.2% \u00b7 Rev: +46.4% YoY \u00b7 Div streak: 13 yrs \u00b7 3Y div CAGR: +7.4% \u00b7 Payout: 16.1%"
+      "statusKey": "monitor",
+      "note": "5yr: +315.0% \u00b7 90d: -7.9% \u00b7 Rev: +46.4% YoY \u00b7 Div streak: 13 yrs \u00b7 3Y div CAGR: +7.4% \u00b7 Payout: 16.1%"
     },
     {
       "ticker": "EQIX",
@@ -2798,14 +2764,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.398,
+        "pct": 0.3559,
         "pass": true
       },
       "t90": {
         "label": "\u2197 Moderate",
         "cls": "t-mod",
         "order": 2,
-        "pct": -0.0235,
+        "pct": -0.0083,
         "pass": true
       },
       "revPass": true,
@@ -2819,44 +2785,78 @@
       "tier": "Dividend Challenger",
       "payoutPct": 121.14,
       "payoutFlag": true,
-      "yieldNum": 1.98,
+      "yieldNum": 1.99,
       "yieldRaw": "2.0%",
       "statusKey": "meets",
-      "note": "5yr: +39.8% \u00b7 90d: -2.4% \u00b7 Rev: +10.4% YoY \u00b7 Div streak: 9 yrs \u00b7 3Y div CAGR: +14.8% \u00b7 Payout: 121.1% \u26a0"
+      "note": "5yr: +35.6% \u00b7 90d: -0.8% \u00b7 Rev: +10.4% YoY \u00b7 Div streak: 9 yrs \u00b7 3Y div CAGR: +14.8% \u00b7 Payout: 121.1% \u26a0"
     },
     {
-      "ticker": "BDX",
-      "company": "Becton, Dickinson and Company",
+      "ticker": "JNJ",
+      "company": "Johnson & Johnson",
       "sector": "Healthcare",
       "t5": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.26,
+        "pct": 0.8283,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2197 Moderate",
+        "cls": "t-mod",
+        "order": 2,
+        "pct": -0.0028,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.059,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 63,
+      "cagr1y": 4.68,
+      "cagr3y": 4.92,
+      "cagr5y": 5.25,
+      "tier": "Dividend King",
+      "payoutPct": 80.12,
+      "payoutFlag": true,
+      "yieldNum": 1.97,
+      "yieldRaw": "2.0%",
+      "statusKey": "meets",
+      "note": "5yr: +82.8% \u00b7 90d: -0.3% \u00b7 Rev: +5.9% YoY \u00b7 Div streak: 63 yrs \u00b7 3Y div CAGR: +4.9% \u00b7 Payout: 80.1% \u26a0"
+    },
+    {
+      "ticker": "BLK",
+      "company": "BlackRock, Inc.",
+      "sector": "Financials",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.395,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.2212,
+        "pct": 0.0601,
         "pass": true
       },
       "revPass": true,
-      "revPct": 0.054,
+      "revPct": 0.191,
       "revAvail": true,
       "divPass": true,
-      "divStreak": 43,
-      "cagr1y": 7.2,
-      "cagr3y": 6.02,
-      "cagr5y": 5.96,
-      "tier": "Dividend Aristocrat",
-      "payoutPct": 83.0,
-      "payoutFlag": true,
-      "yieldNum": 1.95,
-      "yieldRaw": "1.9%",
+      "divStreak": 22,
+      "cagr1y": 2.16,
+      "cagr3y": 2.21,
+      "cagr5y": 7.49,
+      "tier": "Dividend Contender",
+      "payoutPct": 51.0,
+      "payoutFlag": false,
+      "yieldNum": 1.96,
+      "yieldRaw": "2.0%",
       "statusKey": "meets",
-      "note": "5yr: +26.0% \u00b7 90d: +22.1% \u00b7 Rev: +5.4% YoY \u00b7 Div streak: 43 yrs \u00b7 3Y div CAGR: +6.0% \u00b7 Payout: 83.0% \u26a0"
+      "note": "5yr: +39.5% \u00b7 90d: +6.0% \u00b7 Rev: +19.1% YoY \u00b7 Div streak: 22 yrs \u00b7 3Y div CAGR: +2.2% \u00b7 Payout: 51.0%"
     },
     {
       "ticker": "AFL",
@@ -2866,14 +2866,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 1.3857,
+        "pct": 1.4578,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0752,
+        "pct": 0.0787,
         "pass": true
       },
       "revPass": false,
@@ -2890,75 +2890,41 @@
       "yieldNum": 1.95,
       "yieldRaw": "1.9%",
       "statusKey": "border",
-      "note": "5yr: +138.6% \u00b7 90d: +7.5% \u00b7 Rev: -31.0% YoY \u00b7 Div streak: 41 yrs \u00b7 3Y div CAGR: +13.2% \u00b7 Payout: 35.2%"
+      "note": "5yr: +145.8% \u00b7 90d: +7.9% \u00b7 Rev: -31.0% YoY \u00b7 Div streak: 41 yrs \u00b7 3Y div CAGR: +13.2% \u00b7 Payout: 35.2%"
     },
     {
-      "ticker": "TXN",
-      "company": "Texas Instruments Incorporated",
-      "sector": "Technology",
+      "ticker": "BDX",
+      "company": "Becton, Dickinson and Company",
+      "sector": "Healthcare",
       "t5": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.6814,
+        "pct": 0.2166,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0711,
+        "pct": 0.2154,
         "pass": true
       },
       "revPass": true,
-      "revPct": 0.277,
+      "revPct": 0.054,
       "revAvail": true,
       "divPass": true,
-      "divStreak": 27,
-      "cagr1y": 4.56,
-      "cagr3y": 5.45,
-      "cagr5y": 8.13,
+      "divStreak": 43,
+      "cagr1y": 7.2,
+      "cagr3y": 6.02,
+      "cagr5y": 5.96,
       "tier": "Dividend Aristocrat",
-      "payoutPct": 73.67,
-      "payoutFlag": false,
+      "payoutPct": 83.0,
+      "payoutFlag": true,
       "yieldNum": 1.93,
       "yieldRaw": "1.9%",
       "statusKey": "meets",
-      "note": "5yr: +68.1% \u00b7 90d: +7.1% \u00b7 Rev: +27.7% YoY \u00b7 Div streak: 27 yrs \u00b7 3Y div CAGR: +5.5% \u00b7 Payout: 73.7%"
-    },
-    {
-      "ticker": "BLK",
-      "company": "BlackRock, Inc.",
-      "sector": "Financials",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.3925,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.0618,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.191,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 22,
-      "cagr1y": 2.16,
-      "cagr3y": 2.21,
-      "cagr5y": 7.49,
-      "tier": "Dividend Contender",
-      "payoutPct": 51.0,
-      "payoutFlag": false,
-      "yieldNum": 1.93,
-      "yieldRaw": "1.9%",
-      "statusKey": "meets",
-      "note": "5yr: +39.2% \u00b7 90d: +6.2% \u00b7 Rev: +19.1% YoY \u00b7 Div streak: 22 yrs \u00b7 3Y div CAGR: +2.2% \u00b7 Payout: 51.0%"
+      "note": "5yr: +21.7% \u00b7 90d: +21.5% \u00b7 Rev: +5.4% YoY \u00b7 Div streak: 43 yrs \u00b7 3Y div CAGR: +6.0% \u00b7 Payout: 83.0% \u26a0"
     },
     {
       "ticker": "JPM",
@@ -2968,14 +2934,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 1.2599,
+        "pct": 1.2733,
         "pass": true
       },
       "t90": {
         "label": "\u2194 Mixed",
         "cls": "t-mix",
         "order": 3,
-        "pct": -0.0999,
+        "pct": -0.0953,
         "pass": false
       },
       "revPass": true,
@@ -2989,44 +2955,10 @@
       "tier": "Dividend Contender",
       "payoutPct": 25.8,
       "payoutFlag": false,
-      "yieldNum": 1.92,
+      "yieldNum": 1.93,
       "yieldRaw": "1.9%",
       "statusKey": "monitor",
-      "note": "5yr: +126.0% \u00b7 90d: -10.0% \u00b7 Rev: +10.2% YoY \u00b7 Div streak: 15 yrs \u00b7 3Y div CAGR: +11.5% \u00b7 Payout: 25.8%"
-    },
-    {
-      "ticker": "GILD",
-      "company": "Gilead Sciences, Inc.",
-      "sector": "Healthcare",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 1.9656,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.22,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.068,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 10,
-      "cagr1y": 2.6,
-      "cagr3y": 2.67,
-      "cagr5y": 3.04,
-      "tier": "Dividend Contender",
-      "payoutPct": 43.46,
-      "payoutFlag": false,
-      "yieldNum": 1.89,
-      "yieldRaw": "1.9%",
-      "statusKey": "meets",
-      "note": "5yr: +196.6% \u00b7 90d: +22.0% \u00b7 Rev: +6.8% YoY \u00b7 Div streak: 10 yrs \u00b7 3Y div CAGR: +2.7% \u00b7 Payout: 43.5%"
+      "note": "5yr: +127.3% \u00b7 90d: -9.5% \u00b7 Rev: +10.2% YoY \u00b7 Div streak: 15 yrs \u00b7 3Y div CAGR: +11.5% \u00b7 Payout: 25.8%"
     },
     {
       "ticker": "OXY",
@@ -3036,14 +2968,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.8916,
+        "pct": 1.0909,
         "pass": true
       },
       "t90": {
         "label": "\u2194 Mixed",
         "cls": "t-mix",
         "order": 3,
-        "pct": -0.1187,
+        "pct": -0.0727,
         "pass": false
       },
       "revPass": true,
@@ -3057,10 +2989,44 @@
       "tier": "Dividend Starter",
       "payoutPct": 23.16,
       "payoutFlag": false,
-      "yieldNum": 1.89,
+      "yieldNum": 1.91,
       "yieldRaw": "1.9%",
       "statusKey": "monitor",
-      "note": "5yr: +89.2% \u00b7 90d: -11.9% \u00b7 Rev: +19.0% YoY \u00b7 Div streak: 4 yrs \u00b7 3Y div CAGR: +22.7% \u00b7 Payout: 23.2%"
+      "note": "5yr: +109.1% \u00b7 90d: -7.3% \u00b7 Rev: +19.0% YoY \u00b7 Div streak: 4 yrs \u00b7 3Y div CAGR: +22.7% \u00b7 Payout: 23.2%"
+    },
+    {
+      "ticker": "GILD",
+      "company": "Gilead Sciences, Inc.",
+      "sector": "Healthcare",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 1.8397,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.1548,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.068,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 10,
+      "cagr1y": 2.6,
+      "cagr3y": 2.67,
+      "cagr5y": 3.04,
+      "tier": "Dividend Contender",
+      "payoutPct": 43.46,
+      "payoutFlag": false,
+      "yieldNum": 1.86,
+      "yieldRaw": "1.9%",
+      "statusKey": "meets",
+      "note": "5yr: +184.0% \u00b7 90d: +15.5% \u00b7 Rev: +6.8% YoY \u00b7 Div streak: 10 yrs \u00b7 3Y div CAGR: +2.7% \u00b7 Payout: 43.5%"
     },
     {
       "ticker": "UNP",
@@ -3070,14 +3036,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.3633,
+        "pct": 0.3801,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0641,
+        "pct": 0.0762,
         "pass": true
       },
       "revPass": true,
@@ -3091,10 +3057,10 @@
       "tier": "Dividend Aristocrat",
       "payoutPct": 43.37,
       "payoutFlag": false,
-      "yieldNum": 1.85,
-      "yieldRaw": "1.9%",
+      "yieldNum": 1.84,
+      "yieldRaw": "1.8%",
       "statusKey": "meets",
-      "note": "5yr: +36.3% \u00b7 90d: +6.4% \u00b7 Rev: +15.3% YoY \u00b7 Div streak: 27 yrs \u00b7 3Y div CAGR: +2.3% \u00b7 Payout: 43.4%"
+      "note": "5yr: +38.0% \u00b7 90d: +7.6% \u00b7 Rev: +15.3% YoY \u00b7 Div streak: 27 yrs \u00b7 3Y div CAGR: +2.3% \u00b7 Payout: 43.4%"
     },
     {
       "ticker": "INTU",
@@ -3104,14 +3070,14 @@
         "label": "\u26a0 Flagged",
         "cls": "t-flag",
         "order": 4,
-        "pct": -0.5713,
+        "pct": -0.5407,
         "pass": false
       },
       "t90": {
-        "label": "\u26a0 Flagged",
-        "cls": "t-flag",
-        "order": 4,
-        "pct": -0.1274,
+        "label": "\u2194 Mixed",
+        "cls": "t-mix",
+        "order": 3,
+        "pct": -0.0928,
         "pass": false
       },
       "revPass": true,
@@ -3125,10 +3091,10 @@
       "tier": "Dividend Contender",
       "payoutPct": 28.34,
       "payoutFlag": false,
-      "yieldNum": 1.83,
+      "yieldNum": 1.8,
       "yieldRaw": "1.8%",
       "statusKey": "border",
-      "note": "5yr: -57.1% \u00b7 90d: -12.7% \u00b7 Rev: +12.1% YoY \u00b7 Div streak: 14 yrs \u00b7 3Y div CAGR: +15.3% \u00b7 Payout: 28.3%"
+      "note": "5yr: -54.1% \u00b7 90d: -9.3% \u00b7 Rev: +12.1% YoY \u00b7 Div streak: 14 yrs \u00b7 3Y div CAGR: +15.3% \u00b7 Payout: 28.3%"
     },
     {
       "ticker": "FDX",
@@ -3138,14 +3104,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.8033,
+        "pct": 0.6885,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0453,
+        "pct": 0.0181,
         "pass": true
       },
       "revPass": true,
@@ -3159,10 +3125,10 @@
       "tier": "Dividend Contender",
       "payoutPct": 31.27,
       "payoutFlag": false,
-      "yieldNum": 1.71,
+      "yieldNum": 1.72,
       "yieldRaw": "1.7%",
       "statusKey": "meets",
-      "note": "5yr: +80.3% \u00b7 90d: +4.5% \u00b7 Rev: +11.9% YoY \u00b7 Div streak: 23 yrs \u00b7 3Y div CAGR: +10.9% \u00b7 Payout: 31.3%"
+      "note": "5yr: +68.8% \u00b7 90d: +1.8% \u00b7 Rev: +11.9% YoY \u00b7 Div streak: 23 yrs \u00b7 3Y div CAGR: +10.9% \u00b7 Payout: 31.3%"
     },
     {
       "ticker": "CME",
@@ -3172,14 +3138,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.7094,
+        "pct": 0.7507,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.153,
+        "pct": 0.1602,
         "pass": true
       },
       "revPass": true,
@@ -3193,44 +3159,10 @@
       "tier": "No Streak",
       "payoutPct": 92.62,
       "payoutFlag": true,
-      "yieldNum": 1.62,
-      "yieldRaw": "1.6%",
-      "statusKey": "border",
-      "note": "5yr: +70.9% \u00b7 90d: +15.3% \u00b7 Rev: +13.0% YoY \u00b7 3Y div CAGR: -16.2% \u00b7 Payout: 92.6% \u26a0"
-    },
-    {
-      "ticker": "ALL",
-      "company": "The Allstate Corporation",
-      "sector": "Financials",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 1.7572,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.0503,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.005,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 16,
-      "cagr1y": 8.7,
-      "cagr3y": 5.57,
-      "cagr5y": 13.12,
-      "tier": "Dividend Contender",
-      "payoutPct": 9.62,
-      "payoutFlag": false,
       "yieldNum": 1.61,
       "yieldRaw": "1.6%",
-      "statusKey": "meets",
-      "note": "5yr: +175.7% \u00b7 90d: +5.0% \u00b7 Rev: +0.5% YoY \u00b7 Div streak: 16 yrs \u00b7 3Y div CAGR: +5.6% \u00b7 Payout: 9.6%"
+      "statusKey": "border",
+      "note": "5yr: +75.1% \u00b7 90d: +16.0% \u00b7 Rev: +13.0% YoY \u00b7 3Y div CAGR: -16.2% \u00b7 Payout: 92.6% \u26a0"
     },
     {
       "ticker": "MMM",
@@ -3240,14 +3172,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.5404,
+        "pct": 0.552,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.17,
+        "pct": 0.1567,
         "pass": true
       },
       "revPass": true,
@@ -3261,10 +3193,44 @@
       "tier": "No Streak",
       "payoutPct": 45.82,
       "payoutFlag": false,
-      "yieldNum": 1.61,
+      "yieldNum": 1.6,
       "yieldRaw": "1.6%",
       "statusKey": "border",
-      "note": "5yr: +54.0% \u00b7 90d: +17.0% \u00b7 Rev: +1.0% YoY \u00b7 3Y div CAGR: -16.3% \u00b7 Payout: 45.8%"
+      "note": "5yr: +55.2% \u00b7 90d: +15.7% \u00b7 Rev: +1.0% YoY \u00b7 3Y div CAGR: -16.3% \u00b7 Payout: 45.8%"
+    },
+    {
+      "ticker": "ALL",
+      "company": "The Allstate Corporation",
+      "sector": "Financials",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 1.6337,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.0766,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.005,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 16,
+      "cagr1y": 8.7,
+      "cagr3y": 5.57,
+      "cagr5y": 13.12,
+      "tier": "Dividend Contender",
+      "payoutPct": 9.62,
+      "payoutFlag": false,
+      "yieldNum": 1.59,
+      "yieldRaw": "1.6%",
+      "statusKey": "meets",
+      "note": "5yr: +163.4% \u00b7 90d: +7.7% \u00b7 Rev: +0.5% YoY \u00b7 Div streak: 16 yrs \u00b7 3Y div CAGR: +5.6% \u00b7 Payout: 9.6%"
     },
     {
       "ticker": "CSCO",
@@ -3274,14 +3240,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 1.1077,
+        "pct": 1.0985,
         "pass": true
       },
       "t90": {
-        "label": "\u2197 Moderate",
-        "cls": "t-mod",
-        "order": 2,
-        "pct": -0.025,
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.0142,
         "pass": true
       },
       "revPass": true,
@@ -3298,24 +3264,24 @@
       "yieldNum": 1.53,
       "yieldRaw": "1.5%",
       "statusKey": "meets",
-      "note": "5yr: +110.8% \u00b7 90d: -2.5% \u00b7 Rev: +24.4% YoY \u00b7 Div streak: 14 yrs \u00b7 3Y div CAGR: +2.6% \u00b7 Payout: 44.4%"
+      "note": "5yr: +109.9% \u00b7 90d: +1.4% \u00b7 Rev: +24.4% YoY \u00b7 Div streak: 14 yrs \u00b7 3Y div CAGR: +2.6% \u00b7 Payout: 44.4%"
     },
     {
       "ticker": "MDT",
       "company": "Medtronic plc",
       "sector": "Healthcare",
       "t5": {
-        "label": "\u2197 Moderate",
-        "cls": "t-mod",
-        "order": 2,
-        "pct": -0.0173,
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.0975,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0437,
+        "pct": 0.03,
         "pass": true
       },
       "revPass": true,
@@ -3329,10 +3295,10 @@
       "tier": "Dividend Challenger",
       "payoutPct": 55.0,
       "payoutFlag": false,
-      "yieldNum": 1.53,
+      "yieldNum": 1.51,
       "yieldRaw": "1.5%",
       "statusKey": "meets",
-      "note": "5yr: -1.7% \u00b7 90d: +4.4% \u00b7 Rev: +4.5% YoY \u00b7 Div streak: 7 yrs \u00b7 3Y div CAGR: +2.0% \u00b7 Payout: 55.0%"
+      "note": "5yr: +9.8% \u00b7 90d: +3.0% \u00b7 Rev: +4.5% YoY \u00b7 Div streak: 7 yrs \u00b7 3Y div CAGR: +2.0% \u00b7 Payout: 55.0%"
     },
     {
       "ticker": "TEL",
@@ -3342,14 +3308,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.4673,
+        "pct": 0.4641,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0302,
+        "pct": 0.0346,
         "pass": true
       },
       "revPass": true,
@@ -3366,7 +3332,7 @@
       "yieldNum": 1.38,
       "yieldRaw": "1.4%",
       "statusKey": "border",
-      "note": "5yr: +46.7% \u00b7 90d: +3.0% \u00b7 Rev: +11.9% YoY \u00b7 3Y div CAGR: -1.7% \u00b7 Payout: 26.9%"
+      "note": "5yr: +46.4% \u00b7 90d: +3.5% \u00b7 Rev: +11.9% YoY \u00b7 3Y div CAGR: -1.7% \u00b7 Payout: 26.9%"
     },
     {
       "ticker": "RTX",
@@ -3376,14 +3342,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 1.6602,
+        "pct": 1.7434,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0475,
+        "pct": 0.0512,
         "pass": true
       },
       "revPass": true,
@@ -3400,7 +3366,7 @@
       "yieldNum": 1.37,
       "yieldRaw": "1.4%",
       "statusKey": "meets",
-      "note": "5yr: +166.0% \u00b7 90d: +4.8% \u00b7 Rev: +11.1% YoY \u00b7 Div streak: 33 yrs \u00b7 3Y div CAGR: +7.3% \u00b7 Payout: 45.9%"
+      "note": "5yr: +174.3% \u00b7 90d: +5.1% \u00b7 Rev: +11.1% YoY \u00b7 Div streak: 33 yrs \u00b7 3Y div CAGR: +7.3% \u00b7 Payout: 45.9%"
     },
     {
       "ticker": "TJX",
@@ -3410,14 +3376,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 1.0006,
+        "pct": 0.9932,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1077,
+        "pct": 0.0826,
         "pass": true
       },
       "revPass": true,
@@ -3431,10 +3397,10 @@
       "tier": "Dividend Challenger",
       "payoutPct": 32.85,
       "payoutFlag": false,
-      "yieldNum": 1.36,
-      "yieldRaw": "1.4%",
+      "yieldNum": 1.34,
+      "yieldRaw": "1.3%",
       "statusKey": "meets",
-      "note": "5yr: +100.1% \u00b7 90d: +10.8% \u00b7 Rev: +5.5% YoY \u00b7 Div streak: 5 yrs \u00b7 3Y div CAGR: +12.9% \u00b7 Payout: 32.9%"
+      "note": "5yr: +99.3% \u00b7 90d: +8.3% \u00b7 Rev: +5.5% YoY \u00b7 Div streak: 5 yrs \u00b7 3Y div CAGR: +12.9% \u00b7 Payout: 32.9%"
     },
     {
       "ticker": "VLO",
@@ -3444,14 +3410,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 4.7921,
+        "pct": 4.9106,
         "pass": true
       },
       "t90": {
-        "label": "\u2194 Mixed",
-        "cls": "t-mix",
-        "order": 3,
-        "pct": -0.0881,
+        "label": "\u26a0 Flagged",
+        "cls": "t-flag",
+        "order": 4,
+        "pct": -0.1478,
         "pass": false
       },
       "revPass": true,
@@ -3468,7 +3434,7 @@
       "yieldNum": 1.33,
       "yieldRaw": "1.3%",
       "statusKey": "monitor",
-      "note": "5yr: +479.2% \u00b7 90d: -8.8% \u00b7 Rev: +46.5% YoY \u00b7 Div streak: 15 yrs \u00b7 3Y div CAGR: +4.9% \u00b7 Payout: 10.8%"
+      "note": "5yr: +491.1% \u00b7 90d: -14.8% \u00b7 Rev: +46.5% YoY \u00b7 Div streak: 15 yrs \u00b7 3Y div CAGR: +4.9% \u00b7 Payout: 10.8%"
     },
     {
       "ticker": "EMR",
@@ -3478,14 +3444,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.9937,
+        "pct": 0.9819,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1045,
+        "pct": 0.0917,
         "pass": true
       },
       "revPass": true,
@@ -3499,44 +3465,10 @@
       "tier": "Dividend Aristocrat",
       "payoutPct": 46.35,
       "payoutFlag": false,
-      "yieldNum": 1.31,
+      "yieldNum": 1.33,
       "yieldRaw": "1.3%",
       "statusKey": "meets",
-      "note": "5yr: +99.4% \u00b7 90d: +10.4% \u00b7 Rev: +7.1% YoY \u00b7 Div streak: 34 yrs \u00b7 3Y div CAGR: +1.2% \u00b7 Payout: 46.4%"
-    },
-    {
-      "ticker": "WELL",
-      "company": "Welltower Inc.",
-      "sector": "Real Estate",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 2.4387,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.0785,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.384,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 4,
-      "cagr1y": 10.16,
-      "cagr3y": 4.94,
-      "cagr5y": 0.87,
-      "tier": "Dividend Starter",
-      "payoutPct": 130.08,
-      "payoutFlag": true,
-      "yieldNum": 1.27,
-      "yieldRaw": "1.3%",
-      "statusKey": "meets",
-      "note": "5yr: +243.9% \u00b7 90d: +7.8% \u00b7 Rev: +38.4% YoY \u00b7 Div streak: 4 yrs \u00b7 3Y div CAGR: +4.9% \u00b7 Payout: 130.1% \u26a0"
+      "note": "5yr: +98.2% \u00b7 90d: +9.2% \u00b7 Rev: +7.1% YoY \u00b7 Div streak: 34 yrs \u00b7 3Y div CAGR: +1.2% \u00b7 Payout: 46.4%"
     },
     {
       "ticker": "ETN",
@@ -3546,14 +3478,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 1.1825,
+        "pct": 1.1459,
         "pass": true
       },
       "t90": {
         "label": "\u26a0 Flagged",
         "cls": "t-flag",
         "order": 4,
-        "pct": -0.1871,
+        "pct": -0.225,
         "pass": false
       },
       "revPass": true,
@@ -3567,44 +3499,10 @@
       "tier": "Dividend Challenger",
       "payoutPct": 43.36,
       "payoutFlag": false,
-      "yieldNum": 1.22,
-      "yieldRaw": "1.2%",
+      "yieldNum": 1.27,
+      "yieldRaw": "1.3%",
       "statusKey": "monitor",
-      "note": "5yr: +118.3% \u00b7 90d: -18.7% \u00b7 Rev: +28.0% YoY \u00b7 Div streak: 5 yrs \u00b7 3Y div CAGR: +8.7% \u00b7 Payout: 43.4%"
-    },
-    {
-      "ticker": "MSCI",
-      "company": "MSCI Inc.",
-      "sector": "Financials",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.1139,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.1933,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.124,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 11,
-      "cagr1y": 12.5,
-      "cagr3y": 16.28,
-      "cagr5y": 19.78,
-      "tier": "Dividend Contender",
-      "payoutPct": 42.04,
-      "payoutFlag": false,
-      "yieldNum": 1.21,
-      "yieldRaw": "1.2%",
-      "statusKey": "meets",
-      "note": "5yr: +11.4% \u00b7 90d: +19.3% \u00b7 Rev: +12.4% YoY \u00b7 Div streak: 11 yrs \u00b7 3Y div CAGR: +16.3% \u00b7 Payout: 42.0%"
+      "note": "5yr: +114.6% \u00b7 90d: -22.5% \u00b7 Rev: +28.0% YoY \u00b7 Div streak: 5 yrs \u00b7 3Y div CAGR: +8.7% \u00b7 Payout: 43.4%"
     },
     {
       "ticker": "ADI",
@@ -3614,14 +3512,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 1.1118,
+        "pct": 1.1598,
         "pass": true
       },
       "t90": {
         "label": "\u2194 Mixed",
         "cls": "t-mix",
         "order": 3,
-        "pct": -0.0557,
+        "pct": -0.097,
         "pass": false
       },
       "revPass": true,
@@ -3635,10 +3533,112 @@
       "tier": "Dividend Contender",
       "payoutPct": 42.02,
       "payoutFlag": false,
+      "yieldNum": 1.26,
+      "yieldRaw": "1.3%",
+      "statusKey": "monitor",
+      "note": "5yr: +116.0% \u00b7 90d: -9.7% \u00b7 Rev: +42.2% YoY \u00b7 Div streak: 22 yrs \u00b7 3Y div CAGR: +9.2% \u00b7 Payout: 42.0%"
+    },
+    {
+      "ticker": "WELL",
+      "company": "Welltower Inc.",
+      "sector": "Real Estate",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 2.4352,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.1158,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.384,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 4,
+      "cagr1y": 10.16,
+      "cagr3y": 4.94,
+      "cagr5y": 0.87,
+      "tier": "Dividend Starter",
+      "payoutPct": 130.08,
+      "payoutFlag": true,
+      "yieldNum": 1.25,
+      "yieldRaw": "1.2%",
+      "statusKey": "meets",
+      "note": "5yr: +243.5% \u00b7 90d: +11.6% \u00b7 Rev: +38.4% YoY \u00b7 Div streak: 4 yrs \u00b7 3Y div CAGR: +4.9% \u00b7 Payout: 130.1% \u26a0"
+    },
+    {
+      "ticker": "MSCI",
+      "company": "MSCI Inc.",
+      "sector": "Financials",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.1852,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.1968,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.124,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 11,
+      "cagr1y": 12.5,
+      "cagr3y": 16.28,
+      "cagr5y": 19.78,
+      "tier": "Dividend Contender",
+      "payoutPct": 42.04,
+      "payoutFlag": false,
       "yieldNum": 1.2,
       "yieldRaw": "1.2%",
-      "statusKey": "monitor",
-      "note": "5yr: +111.2% \u00b7 90d: -5.6% \u00b7 Rev: +42.2% YoY \u00b7 Div streak: 22 yrs \u00b7 3Y div CAGR: +9.2% \u00b7 Payout: 42.0%"
+      "statusKey": "meets",
+      "note": "5yr: +18.5% \u00b7 90d: +19.7% \u00b7 Rev: +12.4% YoY \u00b7 Div streak: 11 yrs \u00b7 3Y div CAGR: +16.3% \u00b7 Payout: 42.0%"
+    },
+    {
+      "ticker": "AXP",
+      "company": "American Express Company",
+      "sector": "Financials",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 1.0496,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2197 Moderate",
+        "cls": "t-mod",
+        "order": 2,
+        "pct": -0.007,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.113,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 21,
+      "cagr1y": 17.04,
+      "cagr3y": 16.67,
+      "cagr5y": 12.94,
+      "tier": "Dividend Contender",
+      "payoutPct": 15.32,
+      "payoutFlag": false,
+      "yieldNum": 1.19,
+      "yieldRaw": "1.2%",
+      "statusKey": "meets",
+      "note": "5yr: +105.0% \u00b7 90d: -0.7% \u00b7 Rev: +11.3% YoY \u00b7 Div streak: 21 yrs \u00b7 3Y div CAGR: +16.7% \u00b7 Payout: 15.3%"
     },
     {
       "ticker": "LIN",
@@ -3648,14 +3648,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.6917,
+        "pct": 0.6732,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1364,
+        "pct": 0.1376,
         "pass": true
       },
       "revPass": true,
@@ -3672,75 +3672,7 @@
       "yieldNum": 1.19,
       "yieldRaw": "1.2%",
       "statusKey": "meets",
-      "note": "5yr: +69.2% \u00b7 90d: +13.6% \u00b7 Rev: +9.2% YoY \u00b7 Div streak: 33 yrs \u00b7 3Y div CAGR: +8.6% \u00b7 Payout: 41.8%"
-    },
-    {
-      "ticker": "TRV",
-      "company": "The Travelers Companies, Inc.",
-      "sector": "Financials",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 1.891,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.087,
-        "pass": true
-      },
-      "revPass": false,
-      "revPct": -0.005,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 20,
-      "cagr1y": 4.82,
-      "cagr3y": 5.83,
-      "cagr5y": 5.24,
-      "tier": "Dividend Contender",
-      "payoutPct": 12.36,
-      "payoutFlag": false,
-      "yieldNum": 1.17,
-      "yieldRaw": "1.2%",
-      "statusKey": "border",
-      "note": "5yr: +189.1% \u00b7 90d: +8.7% \u00b7 Rev: -0.5% YoY \u00b7 Div streak: 20 yrs \u00b7 3Y div CAGR: +5.8% \u00b7 Payout: 12.4%"
-    },
-    {
-      "ticker": "AXP",
-      "company": "American Express Company",
-      "sector": "Financials",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.9738,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2197 Moderate",
-        "cls": "t-mod",
-        "order": 2,
-        "pct": -0.0421,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.113,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 21,
-      "cagr1y": 17.04,
-      "cagr3y": 16.67,
-      "cagr5y": 12.94,
-      "tier": "Dividend Contender",
-      "payoutPct": 15.32,
-      "payoutFlag": false,
-      "yieldNum": 1.17,
-      "yieldRaw": "1.2%",
-      "statusKey": "meets",
-      "note": "5yr: +97.4% \u00b7 90d: -4.2% \u00b7 Rev: +11.3% YoY \u00b7 Div streak: 21 yrs \u00b7 3Y div CAGR: +16.7% \u00b7 Payout: 15.3%"
+      "note": "5yr: +67.3% \u00b7 90d: +13.8% \u00b7 Rev: +9.2% YoY \u00b7 Div streak: 33 yrs \u00b7 3Y div CAGR: +8.6% \u00b7 Payout: 41.8%"
     },
     {
       "ticker": "ICE",
@@ -3750,14 +3682,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.3853,
+        "pct": 0.4219,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1206,
+        "pct": 0.145,
         "pass": true
       },
       "revPass": true,
@@ -3771,10 +3703,44 @@
       "tier": "Dividend Contender",
       "payoutPct": 27.79,
       "payoutFlag": false,
+      "yieldNum": 1.16,
+      "yieldRaw": "1.2%",
+      "statusKey": "meets",
+      "note": "5yr: +42.2% \u00b7 90d: +14.5% \u00b7 Rev: +14.7% YoY \u00b7 Div streak: 12 yrs \u00b7 3Y div CAGR: +8.1% \u00b7 Payout: 27.8%"
+    },
+    {
+      "ticker": "TRV",
+      "company": "The Travelers Companies, Inc.",
+      "sector": "Financials",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 1.8251,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.0911,
+        "pass": true
+      },
+      "revPass": false,
+      "revPct": -0.005,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 20,
+      "cagr1y": 4.82,
+      "cagr3y": 5.83,
+      "cagr5y": 5.24,
+      "tier": "Dividend Contender",
+      "payoutPct": 12.36,
+      "payoutFlag": false,
       "yieldNum": 1.15,
       "yieldRaw": "1.1%",
-      "statusKey": "meets",
-      "note": "5yr: +38.5% \u00b7 90d: +12.1% \u00b7 Rev: +14.7% YoY \u00b7 Div streak: 12 yrs \u00b7 3Y div CAGR: +8.1% \u00b7 Payout: 27.8%"
+      "statusKey": "border",
+      "note": "5yr: +182.5% \u00b7 90d: +9.1% \u00b7 Rev: -0.5% YoY \u00b7 Div streak: 20 yrs \u00b7 3Y div CAGR: +5.8% \u00b7 Payout: 12.4%"
     },
     {
       "ticker": "SYK",
@@ -3784,14 +3750,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.2731,
+        "pct": 0.317,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.144,
+        "pct": 0.1445,
         "pass": true
       },
       "revPass": true,
@@ -3805,10 +3771,10 @@
       "tier": "Dividend Contender",
       "payoutPct": 37.49,
       "payoutFlag": false,
-      "yieldNum": 1.12,
+      "yieldNum": 1.11,
       "yieldRaw": "1.1%",
       "statusKey": "meets",
-      "note": "5yr: +27.3% \u00b7 90d: +14.4% \u00b7 Rev: +7.6% YoY \u00b7 Div streak: 16 yrs \u00b7 3Y div CAGR: +6.2% \u00b7 Payout: 37.5%"
+      "note": "5yr: +31.7% \u00b7 90d: +14.4% \u00b7 Rev: +7.6% YoY \u00b7 Div streak: 16 yrs \u00b7 3Y div CAGR: +6.2% \u00b7 Payout: 37.5%"
     },
     {
       "ticker": "FCX",
@@ -3818,14 +3784,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.5225,
+        "pct": 0.4815,
         "pass": true
       },
       "t90": {
         "label": "\u26a0 Flagged",
         "cls": "t-flag",
         "order": 4,
-        "pct": -0.2312,
+        "pct": -0.264,
         "pass": false
       },
       "revPass": true,
@@ -3842,7 +3808,7 @@
       "yieldNum": 1.11,
       "yieldRaw": "1.1%",
       "statusKey": "monitor",
-      "note": "5yr: +52.2% \u00b7 90d: -23.1% \u00b7 Rev: +8.2% YoY \u00b7 Div streak: 5 yrs \u00b7 3Y div CAGR: +0.0% \u00b7 Payout: 25.2%"
+      "note": "5yr: +48.1% \u00b7 90d: -26.4% \u00b7 Rev: +8.2% YoY \u00b7 Div streak: 5 yrs \u00b7 3Y div CAGR: +0.0% \u00b7 Payout: 25.2%"
     },
     {
       "ticker": "MPC",
@@ -3852,14 +3818,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 5.5228,
+        "pct": 5.5884,
         "pass": true
       },
       "t90": {
-        "label": "\u2194 Mixed",
-        "cls": "t-mix",
-        "order": 3,
-        "pct": -0.053,
+        "label": "\u26a0 Flagged",
+        "cls": "t-flag",
+        "order": 4,
+        "pct": -0.1261,
         "pass": false
       },
       "revPass": true,
@@ -3876,75 +3842,7 @@
       "yieldNum": 1.09,
       "yieldRaw": "1.1%",
       "statusKey": "monitor",
-      "note": "5yr: +552.3% \u00b7 90d: -5.3% \u00b7 Rev: +60.9% YoY \u00b7 Div streak: 14 yrs \u00b7 3Y div CAGR: +14.4% \u00b7 Payout: 7.9%"
-    },
-    {
-      "ticker": "CHD",
-      "company": "Church & Dwight Co., Inc.",
-      "sector": "Consumer Defensive",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.2628,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.212,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.01,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 35,
-      "cagr1y": 3.87,
-      "cagr3y": 3.9,
-      "cagr5y": 4.21,
-      "tier": "Dividend Aristocrat",
-      "payoutPct": 37.35,
-      "payoutFlag": false,
-      "yieldNum": 1.07,
-      "yieldRaw": "1.1%",
-      "statusKey": "meets",
-      "note": "5yr: +26.3% \u00b7 90d: +21.2% \u00b7 Rev: +1.0% YoY \u00b7 Div streak: 35 yrs \u00b7 3Y div CAGR: +3.9% \u00b7 Payout: 37.4%"
-    },
-    {
-      "ticker": "CB",
-      "company": "Chubb Limited",
-      "sector": "Financials",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 1.0979,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.1117,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.003,
-      "revAvail": true,
-      "divPass": false,
-      "divStreak": 0,
-      "cagr1y": -47.63,
-      "cagr3y": -17.02,
-      "cagr5y": -9.46,
-      "tier": "No Streak",
-      "payoutPct": 13.95,
-      "payoutFlag": false,
-      "yieldNum": 1.06,
-      "yieldRaw": "1.1%",
-      "statusKey": "border",
-      "note": "5yr: +109.8% \u00b7 90d: +11.2% \u00b7 Rev: +0.3% YoY \u00b7 3Y div CAGR: -17.0% \u00b7 Payout: 13.9%"
+      "note": "5yr: +558.8% \u00b7 90d: -12.6% \u00b7 Rev: +60.9% YoY \u00b7 Div streak: 14 yrs \u00b7 3Y div CAGR: +14.4% \u00b7 Payout: 7.9%"
     },
     {
       "ticker": "CAT",
@@ -3954,14 +3852,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 2.1652,
+        "pct": 2.0411,
         "pass": true
       },
       "t90": {
         "label": "\u26a0 Flagged",
         "cls": "t-flag",
         "order": 4,
-        "pct": -0.2741,
+        "pct": -0.3016,
         "pass": false
       },
       "revPass": true,
@@ -3975,10 +3873,112 @@
       "tier": "Dividend Contender",
       "payoutPct": 24.18,
       "payoutFlag": false,
-      "yieldNum": 1.05,
+      "yieldNum": 1.07,
       "yieldRaw": "1.1%",
       "statusKey": "monitor",
-      "note": "5yr: +216.5% \u00b7 90d: -27.4% \u00b7 Rev: +17.3% YoY \u00b7 Div streak: 12 yrs \u00b7 3Y div CAGR: +8.1% \u00b7 Payout: 24.2%"
+      "note": "5yr: +204.1% \u00b7 90d: -30.2% \u00b7 Rev: +17.3% YoY \u00b7 Div streak: 12 yrs \u00b7 3Y div CAGR: +8.1% \u00b7 Payout: 24.2%"
+    },
+    {
+      "ticker": "CHD",
+      "company": "Church & Dwight Co., Inc.",
+      "sector": "Consumer Defensive",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.2291,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.202,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.01,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 35,
+      "cagr1y": 3.87,
+      "cagr3y": 3.9,
+      "cagr5y": 4.21,
+      "tier": "Dividend Aristocrat",
+      "payoutPct": 37.35,
+      "payoutFlag": false,
+      "yieldNum": 1.06,
+      "yieldRaw": "1.1%",
+      "statusKey": "meets",
+      "note": "5yr: +22.9% \u00b7 90d: +20.2% \u00b7 Rev: +1.0% YoY \u00b7 Div streak: 35 yrs \u00b7 3Y div CAGR: +3.9% \u00b7 Payout: 37.4%"
+    },
+    {
+      "ticker": "CB",
+      "company": "Chubb Limited",
+      "sector": "Financials",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 1.1216,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.111,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.003,
+      "revAvail": true,
+      "divPass": false,
+      "divStreak": 0,
+      "cagr1y": -47.63,
+      "cagr3y": -17.02,
+      "cagr5y": -9.46,
+      "tier": "No Streak",
+      "payoutPct": 13.95,
+      "payoutFlag": false,
+      "yieldNum": 1.05,
+      "yieldRaw": "1.1%",
+      "statusKey": "border",
+      "note": "5yr: +112.2% \u00b7 90d: +11.1% \u00b7 Rev: +0.3% YoY \u00b7 3Y div CAGR: -17.0% \u00b7 Payout: 13.9%"
+    },
+    {
+      "ticker": "GLW",
+      "company": "Corning Incorporated",
+      "sector": "Technology",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 2.295,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u26a0 Flagged",
+        "cls": "t-flag",
+        "order": 4,
+        "pct": -0.2849,
+        "pass": false
+      },
+      "revPass": true,
+      "revPct": 0.184,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 18,
+      "cagr1y": 0.0,
+      "cagr3y": 1.22,
+      "cagr5y": 4.94,
+      "tier": "Dividend Contender",
+      "payoutPct": 45.34,
+      "payoutFlag": false,
+      "yieldNum": 0.99,
+      "yieldRaw": "1.0%",
+      "statusKey": "monitor",
+      "note": "5yr: +229.5% \u00b7 90d: -28.5% \u00b7 Rev: +18.4% YoY \u00b7 Div streak: 18 yrs \u00b7 3Y div CAGR: +1.2% \u00b7 Payout: 45.3%"
     },
     {
       "ticker": "DOV",
@@ -3988,14 +3988,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.3113,
+        "pct": 0.292,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1209,
+        "pct": 0.1071,
         "pass": true
       },
       "revPass": true,
@@ -4009,10 +4009,10 @@
       "tier": "Dividend Aristocrat",
       "payoutPct": 24.33,
       "payoutFlag": false,
-      "yieldNum": 0.98,
+      "yieldNum": 0.99,
       "yieldRaw": "1.0%",
       "statusKey": "meets",
-      "note": "5yr: +31.1% \u00b7 90d: +12.1% \u00b7 Rev: +7.5% YoY \u00b7 Div streak: 41 yrs \u00b7 3Y div CAGR: +1.0% \u00b7 Payout: 24.3%"
+      "note": "5yr: +29.2% \u00b7 90d: +10.7% \u00b7 Rev: +7.5% YoY \u00b7 Div streak: 41 yrs \u00b7 3Y div CAGR: +1.0% \u00b7 Payout: 24.3%"
     },
     {
       "ticker": "DE",
@@ -4022,14 +4022,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.9905,
+        "pct": 1.0336,
         "pass": true
       },
       "t90": {
         "label": "\u2197 Moderate",
         "cls": "t-mod",
         "order": 2,
-        "pct": -0.0086,
+        "pct": -0.031,
         "pass": true
       },
       "revPass": false,
@@ -4046,75 +4046,7 @@
       "yieldNum": 0.97,
       "yieldRaw": "1.0%",
       "statusKey": "border",
-      "note": "5yr: +99.1% \u00b7 90d: -0.9% \u00b7 Rev: -1.8% YoY \u00b7 Div streak: 38 yrs \u00b7 3Y div CAGR: +12.8% \u00b7 Payout: 36.0%"
-    },
-    {
-      "ticker": "GLW",
-      "company": "Corning Incorporated",
-      "sector": "Technology",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 2.4143,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u26a0 Flagged",
-        "cls": "t-flag",
-        "order": 4,
-        "pct": -0.3147,
-        "pass": false
-      },
-      "revPass": true,
-      "revPct": 0.184,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 18,
-      "cagr1y": 0.0,
-      "cagr3y": 1.22,
-      "cagr5y": 4.94,
-      "tier": "Dividend Contender",
-      "payoutPct": 45.34,
-      "payoutFlag": false,
-      "yieldNum": 0.94,
-      "yieldRaw": "0.9%",
-      "statusKey": "monitor",
-      "note": "5yr: +241.4% \u00b7 90d: -31.5% \u00b7 Rev: +18.4% YoY \u00b7 Div streak: 18 yrs \u00b7 3Y div CAGR: +1.2% \u00b7 Payout: 45.3%"
-    },
-    {
-      "ticker": "NEM",
-      "company": "Newmont Corporation",
-      "sector": "Materials",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 1.3263,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2194 Mixed",
-        "cls": "t-mix",
-        "order": 3,
-        "pct": -0.0943,
-        "pass": false
-      },
-      "revPass": true,
-      "revPct": 0.152,
-      "revAvail": true,
-      "divPass": false,
-      "divStreak": 1,
-      "cagr1y": 0.0,
-      "cagr3y": -23.11,
-      "cagr5y": -0.78,
-      "tier": "No Streak",
-      "payoutPct": 11.95,
-      "payoutFlag": false,
-      "yieldNum": 0.94,
-      "yieldRaw": "0.9%",
-      "statusKey": "border",
-      "note": "5yr: +132.6% \u00b7 90d: -9.4% \u00b7 Rev: +15.2% YoY \u00b7 Div streak: 1 yr \u00b7 3Y div CAGR: -23.1% \u00b7 Payout: 11.9%"
+      "note": "5yr: +103.4% \u00b7 90d: -3.1% \u00b7 Rev: -1.8% YoY \u00b7 Div streak: 38 yrs \u00b7 3Y div CAGR: +12.8% \u00b7 Payout: 36.0%"
     },
     {
       "ticker": "ECL",
@@ -4124,14 +4056,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.4293,
+        "pct": 0.4482,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1382,
+        "pct": 0.1481,
         "pass": true
       },
       "revPass": true,
@@ -4148,7 +4080,41 @@
       "yieldNum": 0.93,
       "yieldRaw": "0.9%",
       "statusKey": "meets",
-      "note": "5yr: +42.9% \u00b7 90d: +13.8% \u00b7 Rev: +12.7% YoY \u00b7 Div streak: 23 yrs \u00b7 3Y div CAGR: +9.2% \u00b7 Payout: 39.7%"
+      "note": "5yr: +44.8% \u00b7 90d: +14.8% \u00b7 Rev: +12.7% YoY \u00b7 Div streak: 23 yrs \u00b7 3Y div CAGR: +9.2% \u00b7 Payout: 39.7%"
+    },
+    {
+      "ticker": "NEM",
+      "company": "Newmont Corporation",
+      "sector": "Materials",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 1.164,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2194 Mixed",
+        "cls": "t-mix",
+        "order": 3,
+        "pct": -0.0859,
+        "pass": false
+      },
+      "revPass": true,
+      "revPct": 0.152,
+      "revAvail": true,
+      "divPass": false,
+      "divStreak": 1,
+      "cagr1y": 0.0,
+      "cagr3y": -23.11,
+      "cagr5y": -0.78,
+      "tier": "No Streak",
+      "payoutPct": 11.95,
+      "payoutFlag": false,
+      "yieldNum": 0.91,
+      "yieldRaw": "0.9%",
+      "statusKey": "border",
+      "note": "5yr: +116.4% \u00b7 90d: -8.6% \u00b7 Rev: +15.2% YoY \u00b7 Div streak: 1 yr \u00b7 3Y div CAGR: -23.1% \u00b7 Payout: 11.9%"
     },
     {
       "ticker": "SHW",
@@ -4158,14 +4124,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0953,
+        "pct": 0.108,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1235,
+        "pct": 0.1258,
         "pass": true
       },
       "revPass": true,
@@ -4182,7 +4148,7 @@
       "yieldNum": 0.88,
       "yieldRaw": "0.9%",
       "statusKey": "meets",
-      "note": "5yr: +9.5% \u00b7 90d: +12.3% \u00b7 Rev: +7.9% YoY \u00b7 Div streak: 40 yrs \u00b7 3Y div CAGR: +9.6% \u00b7 Payout: 29.4%"
+      "note": "5yr: +10.8% \u00b7 90d: +12.6% \u00b7 Rev: +7.9% YoY \u00b7 Div streak: 40 yrs \u00b7 3Y div CAGR: +9.6% \u00b7 Payout: 29.4%"
     },
     {
       "ticker": "MSI",
@@ -4192,14 +4158,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 1.2821,
+        "pct": 1.2636,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.226,
+        "pct": 0.2094,
         "pass": true
       },
       "revPass": true,
@@ -4213,112 +4179,10 @@
       "tier": "Dividend Contender",
       "payoutPct": 38.94,
       "payoutFlag": false,
-      "yieldNum": 0.86,
-      "yieldRaw": "0.9%",
-      "statusKey": "meets",
-      "note": "5yr: +128.2% \u00b7 90d: +22.6% \u00b7 Rev: +12.2% YoY \u00b7 Div streak: 14 yrs \u00b7 3Y div CAGR: +11.3% \u00b7 Payout: 38.9%"
-    },
-    {
-      "ticker": "NUE",
-      "company": "Nucor Corporation",
-      "sector": "Materials",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 1.5811,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.0498,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.32,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 16,
-      "cagr1y": 1.84,
-      "cagr3y": 3.21,
-      "cagr5y": 6.49,
-      "tier": "Dividend Contender",
-      "payoutPct": 14.27,
-      "payoutFlag": false,
       "yieldNum": 0.85,
       "yieldRaw": "0.8%",
       "statusKey": "meets",
-      "note": "5yr: +158.1% \u00b7 90d: +5.0% \u00b7 Rev: +32.0% YoY \u00b7 Div streak: 16 yrs \u00b7 3Y div CAGR: +3.2% \u00b7 Payout: 14.3%"
-    },
-    {
-      "ticker": "SPGI",
-      "company": "S&P Global Inc.",
-      "sector": "Financials",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.0907,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.1427,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.068,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 12,
-      "cagr1y": 5.49,
-      "cagr3y": 4.97,
-      "cagr5y": 7.46,
-      "tier": "Dividend Contender",
-      "payoutPct": 22.06,
-      "payoutFlag": false,
-      "yieldNum": 0.84,
-      "yieldRaw": "0.8%",
-      "statusKey": "meets",
-      "note": "5yr: +9.1% \u00b7 90d: +14.3% \u00b7 Rev: +6.8% YoY \u00b7 Div streak: 12 yrs \u00b7 3Y div CAGR: +5.0% \u00b7 Payout: 22.1%"
-    },
-    {
-      "ticker": "MCO",
-      "company": "Moody's Corporation",
-      "sector": "Financials",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.2861,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.0338,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.008,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 25,
-      "cagr1y": 10.59,
-      "cagr3y": 10.33,
-      "cagr5y": 10.91,
-      "tier": "Dividend Aristocrat",
-      "payoutPct": 24.59,
-      "payoutFlag": false,
-      "yieldNum": 0.83,
-      "yieldRaw": "0.8%",
-      "statusKey": "meets",
-      "note": "5yr: +28.6% \u00b7 90d: +3.4% \u00b7 Rev: +0.8% YoY \u00b7 Div streak: 25 yrs \u00b7 3Y div CAGR: +10.3% \u00b7 Payout: 24.6%"
+      "note": "5yr: +126.4% \u00b7 90d: +20.9% \u00b7 Rev: +12.2% YoY \u00b7 Div streak: 14 yrs \u00b7 3Y div CAGR: +11.3% \u00b7 Payout: 38.9%"
     },
     {
       "ticker": "MSFT",
@@ -4328,14 +4192,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.3708,
+        "pct": 0.4758,
         "pass": true
       },
       "t90": {
         "label": "\u2194 Mixed",
         "cls": "t-mix",
         "order": 3,
-        "pct": -0.0891,
+        "pct": -0.0695,
         "pass": false
       },
       "revPass": true,
@@ -4349,78 +4213,10 @@
       "tier": "Dividend Contender",
       "payoutPct": 19.0,
       "payoutFlag": false,
-      "yieldNum": 0.79,
+      "yieldNum": 0.82,
       "yieldRaw": "0.8%",
       "statusKey": "monitor",
-      "note": "5yr: +37.1% \u00b7 90d: -8.9% \u00b7 Rev: +18.8% YoY \u00b7 Div streak: 20 yrs \u00b7 3Y div CAGR: +10.2% \u00b7 Payout: 19.0%"
-    },
-    {
-      "ticker": "PH",
-      "company": "Parker-Hannifin Corporation",
-      "sector": "Industrials",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 2.1625,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2197 Moderate",
-        "cls": "t-mod",
-        "order": 2,
-        "pct": -0.0003,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.179,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 37,
-      "cagr1y": 10.36,
-      "cagr3y": 11.88,
-      "cagr5y": 14.84,
-      "tier": "Dividend Aristocrat",
-      "payoutPct": 26.11,
-      "payoutFlag": false,
-      "yieldNum": 0.79,
-      "yieldRaw": "0.8%",
-      "statusKey": "meets",
-      "note": "5yr: +216.2% \u00b7 90d: -0.0% \u00b7 Rev: +17.9% YoY \u00b7 Div streak: 37 yrs \u00b7 3Y div CAGR: +11.9% \u00b7 Payout: 26.1%"
-    },
-    {
-      "ticker": "WMT",
-      "company": "Walmart Inc.",
-      "sector": "Consumer Defensive",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 1.8576,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.1825,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.052,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 43,
-      "cagr1y": 12.98,
-      "cagr3y": 7.98,
-      "cagr5y": 5.48,
-      "tier": "Dividend Aristocrat",
-      "payoutPct": 37.31,
-      "payoutFlag": false,
-      "yieldNum": 0.77,
-      "yieldRaw": "0.8%",
-      "statusKey": "meets",
-      "note": "5yr: +185.8% \u00b7 90d: +18.2% \u00b7 Rev: +5.2% YoY \u00b7 Div streak: 43 yrs \u00b7 3Y div CAGR: +8.0% \u00b7 Payout: 37.3%"
+      "note": "5yr: +47.6% \u00b7 90d: -7.0% \u00b7 Rev: +18.8% YoY \u00b7 Div streak: 20 yrs \u00b7 3Y div CAGR: +10.2% \u00b7 Payout: 19.0%"
     },
     {
       "ticker": "AVGO",
@@ -4430,14 +4226,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 4.5023,
+        "pct": 4.3373,
         "pass": true
       },
       "t90": {
-        "label": "\u2194 Mixed",
-        "cls": "t-mix",
-        "order": 3,
-        "pct": -0.1195,
+        "label": "\u26a0 Flagged",
+        "cls": "t-flag",
+        "order": 4,
+        "pct": -0.1309,
         "pass": false
       },
       "revPass": true,
@@ -4451,10 +4247,180 @@
       "tier": "Dividend Contender",
       "payoutPct": 32.44,
       "payoutFlag": false,
-      "yieldNum": 0.76,
+      "yieldNum": 0.82,
       "yieldRaw": "0.8%",
       "statusKey": "monitor",
-      "note": "5yr: +450.2% \u00b7 90d: -11.9% \u00b7 Rev: +85.5% YoY \u00b7 Div streak: 15 yrs \u00b7 3Y div CAGR: +12.7% \u00b7 Payout: 32.4%"
+      "note": "5yr: +433.7% \u00b7 90d: -13.1% \u00b7 Rev: +85.5% YoY \u00b7 Div streak: 15 yrs \u00b7 3Y div CAGR: +12.7% \u00b7 Payout: 32.4%"
+    },
+    {
+      "ticker": "SPGI",
+      "company": "S&P Global Inc.",
+      "sector": "Financials",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.1214,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.1752,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.068,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 12,
+      "cagr1y": 5.49,
+      "cagr3y": 4.97,
+      "cagr5y": 7.46,
+      "tier": "Dividend Contender",
+      "payoutPct": 22.06,
+      "payoutFlag": false,
+      "yieldNum": 0.82,
+      "yieldRaw": "0.8%",
+      "statusKey": "meets",
+      "note": "5yr: +12.1% \u00b7 90d: +17.5% \u00b7 Rev: +6.8% YoY \u00b7 Div streak: 12 yrs \u00b7 3Y div CAGR: +5.0% \u00b7 Payout: 22.1%"
+    },
+    {
+      "ticker": "MCO",
+      "company": "Moody's Corporation",
+      "sector": "Financials",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.3182,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.0628,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.008,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 25,
+      "cagr1y": 10.59,
+      "cagr3y": 10.33,
+      "cagr5y": 10.91,
+      "tier": "Dividend Aristocrat",
+      "payoutPct": 24.59,
+      "payoutFlag": false,
+      "yieldNum": 0.82,
+      "yieldRaw": "0.8%",
+      "statusKey": "meets",
+      "note": "5yr: +31.8% \u00b7 90d: +6.3% \u00b7 Rev: +0.8% YoY \u00b7 Div streak: 25 yrs \u00b7 3Y div CAGR: +10.3% \u00b7 Payout: 24.6%"
+    },
+    {
+      "ticker": "NUE",
+      "company": "Nucor Corporation",
+      "sector": "Materials",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 1.4295,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.0757,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.32,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 16,
+      "cagr1y": 1.84,
+      "cagr3y": 3.21,
+      "cagr5y": 6.49,
+      "tier": "Dividend Contender",
+      "payoutPct": 14.27,
+      "payoutFlag": false,
+      "yieldNum": 0.82,
+      "yieldRaw": "0.8%",
+      "statusKey": "meets",
+      "note": "5yr: +142.9% \u00b7 90d: +7.6% \u00b7 Rev: +32.0% YoY \u00b7 Div streak: 16 yrs \u00b7 3Y div CAGR: +3.2% \u00b7 Payout: 14.3%"
+    },
+    {
+      "ticker": "PH",
+      "company": "Parker-Hannifin Corporation",
+      "sector": "Industrials",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 2.3333,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.0069,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.179,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 37,
+      "cagr1y": 10.36,
+      "cagr3y": 11.88,
+      "cagr5y": 14.84,
+      "tier": "Dividend Aristocrat",
+      "payoutPct": 26.11,
+      "payoutFlag": false,
+      "yieldNum": 0.8,
+      "yieldRaw": "0.8%",
+      "statusKey": "meets",
+      "note": "5yr: +233.3% \u00b7 90d: +0.7% \u00b7 Rev: +17.9% YoY \u00b7 Div streak: 37 yrs \u00b7 3Y div CAGR: +11.9% \u00b7 Payout: 26.1%"
+    },
+    {
+      "ticker": "WMT",
+      "company": "Walmart Inc.",
+      "sector": "Consumer Defensive",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 1.8821,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.1779,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.052,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 43,
+      "cagr1y": 12.98,
+      "cagr3y": 7.98,
+      "cagr5y": 5.48,
+      "tier": "Dividend Aristocrat",
+      "payoutPct": 37.31,
+      "payoutFlag": false,
+      "yieldNum": 0.76,
+      "yieldRaw": "0.8%",
+      "statusKey": "meets",
+      "note": "5yr: +188.2% \u00b7 90d: +17.8% \u00b7 Rev: +5.2% YoY \u00b7 Div streak: 43 yrs \u00b7 3Y div CAGR: +8.0% \u00b7 Payout: 37.3%"
     },
     {
       "ticker": "ROP",
@@ -4464,14 +4430,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0769,
+        "pct": 0.0643,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.2728,
+        "pct": 0.317,
         "pass": true
       },
       "revPass": true,
@@ -4485,10 +4451,10 @@
       "tier": "Dividend Contender",
       "payoutPct": 14.07,
       "payoutFlag": false,
-      "yieldNum": 0.75,
-      "yieldRaw": "0.8%",
+      "yieldNum": 0.74,
+      "yieldRaw": "0.7%",
       "statusKey": "meets",
-      "note": "5yr: +7.7% \u00b7 90d: +27.3% \u00b7 Rev: +7.6% YoY \u00b7 Div streak: 12 yrs \u00b7 3Y div CAGR: +10.0% \u00b7 Payout: 14.1%"
+      "note": "5yr: +6.4% \u00b7 90d: +31.7% \u00b7 Rev: +7.6% YoY \u00b7 Div streak: 12 yrs \u00b7 3Y div CAGR: +10.0% \u00b7 Payout: 14.1%"
     },
     {
       "ticker": "VMC",
@@ -4498,14 +4464,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.4759,
+        "pct": 0.428,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1551,
+        "pct": 0.1688,
         "pass": true
       },
       "revPass": false,
@@ -4519,78 +4485,10 @@
       "tier": "Dividend Contender",
       "payoutPct": 24.26,
       "payoutFlag": false,
-      "yieldNum": 0.71,
+      "yieldNum": 0.7,
       "yieldRaw": "0.7%",
       "statusKey": "border",
-      "note": "5yr: +47.6% \u00b7 90d: +15.5% \u00b7 Rev: -4.7% YoY \u00b7 Div streak: 13 yrs \u00b7 3Y div CAGR: +7.0% \u00b7 Payout: 24.3%"
-    },
-    {
-      "ticker": "DHR",
-      "company": "Danaher Corporation",
-      "sector": "Healthcare",
-      "t5": {
-        "label": "\u2194 Mixed",
-        "cls": "t-mix",
-        "order": 3,
-        "pct": -0.1575,
-        "pass": false
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.1571,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.083,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 8,
-      "cagr1y": 18.52,
-      "cagr3y": 13.02,
-      "cagr5y": 14.93,
-      "tier": "Dividend Challenger",
-      "payoutPct": 25.17,
-      "payoutFlag": false,
-      "yieldNum": 0.67,
-      "yieldRaw": "0.7%",
-      "statusKey": "border",
-      "note": "5yr: -15.8% \u00b7 90d: +15.7% \u00b7 Rev: +8.3% YoY \u00b7 Div streak: 8 yrs \u00b7 3Y div CAGR: +13.0% \u00b7 Payout: 25.2%"
-    },
-    {
-      "ticker": "HD",
-      "company": "The Home Depot, Inc.",
-      "sector": "Consumer Cyclical",
-      "t5": {
-        "label": "\u2197 Moderate",
-        "cls": "t-mod",
-        "order": 2,
-        "pct": -0.0211,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 0.1651,
-        "pass": true
-      },
-      "revPass": true,
-      "revPct": 0.049,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 23,
-      "cagr1y": 2.22,
-      "cagr3y": 6.58,
-      "cagr5y": 8.92,
-      "tier": "Dividend Contender",
-      "payoutPct": 64.51,
-      "payoutFlag": false,
-      "yieldNum": 0.66,
-      "yieldRaw": "0.7%",
-      "statusKey": "meets",
-      "note": "5yr: -2.1% \u00b7 90d: +16.5% \u00b7 Rev: +4.9% YoY \u00b7 Div streak: 23 yrs \u00b7 3Y div CAGR: +6.6% \u00b7 Payout: 64.5%"
+      "note": "5yr: +42.8% \u00b7 90d: +16.9% \u00b7 Rev: -4.7% YoY \u00b7 Div streak: 13 yrs \u00b7 3Y div CAGR: +7.0% \u00b7 Payout: 24.3%"
     },
     {
       "ticker": "MAR",
@@ -4600,14 +4498,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 1.7577,
+        "pct": 1.9624,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.2703,
+        "pct": 0.2586,
         "pass": true
       },
       "revPass": true,
@@ -4624,7 +4522,75 @@
       "yieldNum": 0.66,
       "yieldRaw": "0.7%",
       "statusKey": "meets",
-      "note": "5yr: +175.8% \u00b7 90d: +27.0% \u00b7 Rev: +11.3% YoY \u00b7 Div streak: 4 yrs \u00b7 3Y div CAGR: +38.2% \u00b7 Payout: 27.9%"
+      "note": "5yr: +196.2% \u00b7 90d: +25.9% \u00b7 Rev: +11.3% YoY \u00b7 Div streak: 4 yrs \u00b7 3Y div CAGR: +38.2% \u00b7 Payout: 27.9%"
+    },
+    {
+      "ticker": "DHR",
+      "company": "Danaher Corporation",
+      "sector": "Healthcare",
+      "t5": {
+        "label": "\u2194 Mixed",
+        "cls": "t-mix",
+        "order": 3,
+        "pct": -0.1386,
+        "pass": false
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.1034,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.083,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 8,
+      "cagr1y": 18.52,
+      "cagr3y": 13.02,
+      "cagr5y": 14.93,
+      "tier": "Dividend Challenger",
+      "payoutPct": 25.17,
+      "payoutFlag": false,
+      "yieldNum": 0.65,
+      "yieldRaw": "0.7%",
+      "statusKey": "border",
+      "note": "5yr: -13.9% \u00b7 90d: +10.3% \u00b7 Rev: +8.3% YoY \u00b7 Div streak: 8 yrs \u00b7 3Y div CAGR: +13.0% \u00b7 Payout: 25.2%"
+    },
+    {
+      "ticker": "HD",
+      "company": "The Home Depot, Inc.",
+      "sector": "Consumer Cyclical",
+      "t5": {
+        "label": "\u2197 Moderate",
+        "cls": "t-mod",
+        "order": 2,
+        "pct": 0.0329,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 0.1818,
+        "pass": true
+      },
+      "revPass": true,
+      "revPct": 0.049,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 23,
+      "cagr1y": 2.22,
+      "cagr3y": 6.58,
+      "cagr5y": 8.92,
+      "tier": "Dividend Contender",
+      "payoutPct": 64.51,
+      "payoutFlag": false,
+      "yieldNum": 0.65,
+      "yieldRaw": "0.7%",
+      "statusKey": "meets",
+      "note": "5yr: +3.3% \u00b7 90d: +18.2% \u00b7 Rev: +4.9% YoY \u00b7 Div streak: 23 yrs \u00b7 3Y div CAGR: +6.6% \u00b7 Payout: 64.5%"
     },
     {
       "ticker": "MLM",
@@ -4634,14 +4600,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.3077,
+        "pct": 0.2731,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0942,
+        "pct": 0.0996,
         "pass": true
       },
       "revPass": true,
@@ -4655,10 +4621,44 @@
       "tier": "Dividend Aristocrat",
       "payoutPct": 24.85,
       "payoutFlag": false,
-      "yieldNum": 0.59,
+      "yieldNum": 0.6,
       "yieldRaw": "0.6%",
       "statusKey": "meets",
-      "note": "5yr: +30.8% \u00b7 90d: +9.4% \u00b7 Rev: +28.3% YoY \u00b7 Div streak: 31 yrs \u00b7 3Y div CAGR: +8.4% \u00b7 Payout: 24.9%"
+      "note": "5yr: +27.3% \u00b7 90d: +10.0% \u00b7 Rev: +28.3% YoY \u00b7 Div streak: 31 yrs \u00b7 3Y div CAGR: +8.4% \u00b7 Payout: 24.9%"
+    },
+    {
+      "ticker": "KLAC",
+      "company": "KLA Corporation",
+      "sector": "Technology",
+      "t5": {
+        "label": "\u2b06 Uptrend",
+        "cls": "t-up",
+        "order": 1,
+        "pct": 2.7546,
+        "pass": true
+      },
+      "t90": {
+        "label": "\u26a0 Flagged",
+        "cls": "t-flag",
+        "order": 4,
+        "pct": -0.2068,
+        "pass": false
+      },
+      "revPass": true,
+      "revPct": 0.289,
+      "revAvail": true,
+      "divPass": true,
+      "divStreak": 10,
+      "cagr1y": 22.31,
+      "cagr3y": 16.34,
+      "cagr5y": 16.15,
+      "tier": "Dividend Contender",
+      "payoutPct": 21.03,
+      "payoutFlag": false,
+      "yieldNum": 0.58,
+      "yieldRaw": "0.6%",
+      "statusKey": "monitor",
+      "note": "5yr: +275.5% \u00b7 90d: -20.7% \u00b7 Rev: +28.9% YoY \u00b7 Div streak: 10 yrs \u00b7 3Y div CAGR: +16.3% \u00b7 Payout: 21.0%"
     },
     {
       "ticker": "AME",
@@ -4668,14 +4668,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.7385,
+        "pct": 0.742,
         "pass": true
       },
       "t90": {
         "label": "\u2197 Moderate",
         "cls": "t-mod",
         "order": 2,
-        "pct": -0.0038,
+        "pct": -0.0063,
         "pass": true
       },
       "revPass": true,
@@ -4692,41 +4692,7 @@
       "yieldNum": 0.55,
       "yieldRaw": "0.6%",
       "statusKey": "meets",
-      "note": "5yr: +73.9% \u00b7 90d: -0.4% \u00b7 Rev: +17.3% YoY \u00b7 Div streak: 23 yrs \u00b7 3Y div CAGR: +12.1% \u00b7 Payout: 18.8%"
-    },
-    {
-      "ticker": "KLAC",
-      "company": "KLA Corporation",
-      "sector": "Technology",
-      "t5": {
-        "label": "\u2b06 Uptrend",
-        "cls": "t-up",
-        "order": 1,
-        "pct": 2.7724,
-        "pass": true
-      },
-      "t90": {
-        "label": "\u26a0 Flagged",
-        "cls": "t-flag",
-        "order": 4,
-        "pct": -0.1809,
-        "pass": false
-      },
-      "revPass": true,
-      "revPct": 0.289,
-      "revAvail": true,
-      "divPass": true,
-      "divStreak": 10,
-      "cagr1y": 22.31,
-      "cagr3y": 16.34,
-      "cagr5y": 16.15,
-      "tier": "Dividend Contender",
-      "payoutPct": 21.03,
-      "payoutFlag": false,
-      "yieldNum": 0.54,
-      "yieldRaw": "0.5%",
-      "statusKey": "monitor",
-      "note": "5yr: +277.2% \u00b7 90d: -18.1% \u00b7 Rev: +28.9% YoY \u00b7 Div streak: 10 yrs \u00b7 3Y div CAGR: +16.3% \u00b7 Payout: 21.0%"
+      "note": "5yr: +74.2% \u00b7 90d: -0.6% \u00b7 Rev: +17.3% YoY \u00b7 Div streak: 23 yrs \u00b7 3Y div CAGR: +12.1% \u00b7 Payout: 18.8%"
     },
     {
       "ticker": "GE",
@@ -4736,14 +4702,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 4.7277,
+        "pct": 4.9836,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.0444,
+        "pct": 0.06,
         "pass": true
       },
       "revPass": true,
@@ -4757,10 +4723,10 @@
       "tier": "Dividend Challenger",
       "payoutPct": 20.23,
       "payoutFlag": false,
-      "yieldNum": 0.52,
+      "yieldNum": 0.53,
       "yieldRaw": "0.5%",
       "statusKey": "meets",
-      "note": "5yr: +472.8% \u00b7 90d: +4.4% \u00b7 Rev: +15.9% YoY \u00b7 Div streak: 6 yrs \u00b7 3Y div CAGR: +93.3% \u00b7 Payout: 20.2%"
+      "note": "5yr: +498.4% \u00b7 90d: +6.0% \u00b7 Rev: +15.9% YoY \u00b7 Div streak: 6 yrs \u00b7 3Y div CAGR: +93.3% \u00b7 Payout: 20.2%"
     },
     {
       "ticker": "COST",
@@ -4770,14 +4736,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 1.1399,
+        "pct": 1.1724,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.2546,
+        "pct": 0.2612,
         "pass": true
       },
       "revPass": true,
@@ -4791,10 +4757,10 @@
       "tier": "No Streak",
       "payoutPct": 26.69,
       "payoutFlag": false,
-      "yieldNum": 0.51,
+      "yieldNum": 0.5,
       "yieldRaw": "0.5%",
       "statusKey": "border",
-      "note": "5yr: +114.0% \u00b7 90d: +25.5% \u00b7 Rev: +11.1% YoY \u00b7 Div streak: 1 yr \u00b7 3Y div CAGR: +13.2% \u00b7 Payout: 26.7%"
+      "note": "5yr: +117.2% \u00b7 90d: +26.1% \u00b7 Rev: +11.1% YoY \u00b7 Div streak: 1 yr \u00b7 3Y div CAGR: +13.2% \u00b7 Payout: 26.7%"
     },
     {
       "ticker": "YUM",
@@ -4804,14 +4770,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.3801,
+        "pct": 0.3949,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.1974,
+        "pct": 0.2176,
         "pass": true
       },
       "revPass": true,
@@ -4825,10 +4791,10 @@
       "tier": "Dividend Challenger",
       "payoutPct": 23.83,
       "payoutFlag": false,
-      "yieldNum": 0.45,
-      "yieldRaw": "0.5%",
+      "yieldNum": 0.44,
+      "yieldRaw": "0.4%",
       "statusKey": "meets",
-      "note": "5yr: +38.0% \u00b7 90d: +19.7% \u00b7 Rev: +3.8% YoY \u00b7 Div streak: 8 yrs \u00b7 3Y div CAGR: +7.6% \u00b7 Payout: 23.8%"
+      "note": "5yr: +39.5% \u00b7 90d: +21.8% \u00b7 Rev: +3.8% YoY \u00b7 Div streak: 8 yrs \u00b7 3Y div CAGR: +7.6% \u00b7 Payout: 23.8%"
     },
     {
       "ticker": "META",
@@ -4838,14 +4804,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.9243,
+        "pct": 0.9678,
         "pass": true
       },
       "t90": {
         "label": "\u2197 Moderate",
         "cls": "t-mod",
         "order": 2,
-        "pct": -0.0293,
+        "pct": -0.022,
         "pass": true
       },
       "revPass": true,
@@ -4859,10 +4825,10 @@
       "tier": "No Streak",
       "payoutPct": 7.16,
       "payoutFlag": false,
-      "yieldNum": 0.33,
+      "yieldNum": 0.34,
       "yieldRaw": "0.3%",
       "statusKey": "border",
-      "note": "5yr: +92.4% \u00b7 90d: -2.9% \u00b7 Rev: +26.1% YoY \u00b7 Div streak: 1 yr \u00b7 Payout: 7.2%"
+      "note": "5yr: +96.8% \u00b7 90d: -2.2% \u00b7 Rev: +26.1% YoY \u00b7 Div streak: 1 yr \u00b7 Payout: 7.2%"
     },
     {
       "ticker": "AAPL",
@@ -4872,14 +4838,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.9752,
+        "pct": 1.0921,
         "pass": true
       },
       "t90": {
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.042,
+        "pct": 0.0404,
         "pass": true
       },
       "revPass": true,
@@ -4896,7 +4862,7 @@
       "yieldNum": 0.31,
       "yieldRaw": "0.3%",
       "statusKey": "meets",
-      "note": "5yr: +97.5% \u00b7 90d: +4.2% \u00b7 Rev: +11.7% YoY \u00b7 Div streak: 22 yrs \u00b7 3Y div CAGR: +4.2% \u00b7 Payout: 11.8%"
+      "note": "5yr: +109.2% \u00b7 90d: +4.0% \u00b7 Rev: +11.7% YoY \u00b7 Div streak: 22 yrs \u00b7 3Y div CAGR: +4.2% \u00b7 Payout: 11.8%"
     },
     {
       "ticker": "GOOGL",
@@ -4906,14 +4872,14 @@
         "label": "\u2b06 Uptrend",
         "cls": "t-up",
         "order": 1,
-        "pct": 0.9511,
+        "pct": 1.0497,
         "pass": true
       },
       "t90": {
         "label": "\u26a0 Flagged",
         "cls": "t-flag",
         "order": 4,
-        "pct": -0.1549,
+        "pct": -0.1768,
         "pass": false
       },
       "revPass": true,
@@ -4927,10 +4893,10 @@
       "tier": "No Streak",
       "payoutPct": 4.49,
       "payoutFlag": false,
-      "yieldNum": 0.29,
+      "yieldNum": 0.3,
       "yieldRaw": "0.3%",
       "statusKey": "border",
-      "note": "5yr: +95.1% \u00b7 90d: -15.5% \u00b7 Rev: +24.7% YoY \u00b7 Div streak: 1 yr \u00b7 Payout: 4.5%"
+      "note": "5yr: +105.0% \u00b7 90d: -17.7% \u00b7 Rev: +24.7% YoY \u00b7 Div streak: 1 yr \u00b7 Payout: 4.5%"
     }
   ]
 }
